@@ -1,0 +1,841 @@
+scenario,anomaly_type,severity_sd,replicate,seed,method,anomaly_lakes,untouched_lakes,roc_auc,scoring_period,exploratory_2023
+point_anomaly,vv_vh_shift,1,1,42,Corrected 16/48,5,445,0.8737078651685394,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,1,42,Corrected 16/48,6,445,0.8880149812734082,selected single month in 2023,True
+point_anomaly,water_jump,3,1,42,Corrected 16/48,5,445,0.9901123595505618,selected single month in 2023,True
+point_anomaly,water_drop,1,1,42,Corrected 16/48,6,445,0.8973782771535581,selected single month in 2023,True
+point_anomaly,water_jump,1,1,42,Corrected 16/48,6,445,0.6917602996254681,selected single month in 2023,True
+point_anomaly,water_jump,2,1,42,Corrected 16/48,5,445,0.8984269662921349,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,1,42,Corrected 16/48,5,445,0.9901123595505619,selected single month in 2023,True
+point_anomaly,water_drop,2,1,42,Corrected 16/48,5,445,0.9860674157303371,selected single month in 2023,True
+point_anomaly,water_drop,3,1,42,Corrected 16/48,6,445,0.9940074906367041,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,1,42,Corrected 16/64,5,445,0.8575280898876405,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,1,42,Corrected 16/64,6,445,0.897752808988764,selected single month in 2023,True
+point_anomaly,water_jump,3,1,42,Corrected 16/64,5,445,0.9896629213483146,selected single month in 2023,True
+point_anomaly,water_drop,1,1,42,Corrected 16/64,6,445,0.8865168539325843,selected single month in 2023,True
+point_anomaly,water_jump,1,1,42,Corrected 16/64,6,445,0.7445692883895131,selected single month in 2023,True
+point_anomaly,water_jump,2,1,42,Corrected 16/64,5,445,0.8862921348314606,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,1,42,Corrected 16/64,5,445,0.9937078651685393,selected single month in 2023,True
+point_anomaly,water_drop,2,1,42,Corrected 16/64,5,445,0.9874157303370787,selected single month in 2023,True
+point_anomaly,water_drop,3,1,42,Corrected 16/64,6,445,0.9940074906367041,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,1,42,Corrected 24/64,5,445,0.9258426966292135,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,1,42,Corrected 24/64,6,445,0.8823970037453183,selected single month in 2023,True
+point_anomaly,water_jump,3,1,42,Corrected 24/64,5,445,0.988314606741573,selected single month in 2023,True
+point_anomaly,water_drop,1,1,42,Corrected 24/64,6,445,0.8831460674157303,selected single month in 2023,True
+point_anomaly,water_jump,1,1,42,Corrected 24/64,6,445,0.7704119850187265,selected single month in 2023,True
+point_anomaly,water_jump,2,1,42,Corrected 24/64,5,445,0.903370786516854,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,1,42,Corrected 24/64,5,445,0.9896629213483147,selected single month in 2023,True
+point_anomaly,water_drop,2,1,42,Corrected 24/64,5,445,0.9842696629213483,selected single month in 2023,True
+point_anomaly,water_drop,3,1,42,Corrected 24/64,6,445,0.9913857677902622,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,1,42,Seasonal baseline,5,445,0.752808988764045,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,1,42,Seasonal baseline,6,445,0.9659176029962546,selected single month in 2023,True
+point_anomaly,water_jump,3,1,42,Seasonal baseline,5,445,0.9856179775280899,selected single month in 2023,True
+point_anomaly,water_drop,1,1,42,Seasonal baseline,6,445,0.8202247191011236,selected single month in 2023,True
+point_anomaly,water_jump,1,1,42,Seasonal baseline,6,445,0.6689138576779026,selected single month in 2023,True
+point_anomaly,water_jump,2,1,42,Seasonal baseline,5,445,0.941123595505618,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,1,42,Seasonal baseline,5,445,0.9928089887640449,selected single month in 2023,True
+point_anomaly,water_drop,2,1,42,Seasonal baseline,5,445,0.9856179775280899,selected single month in 2023,True
+point_anomaly,water_drop,3,1,42,Seasonal baseline,6,445,0.9943820224719102,selected single month in 2023,True
+sudden_persistent_step,vv_vh_shift,1,1,42,Corrected 16/48,5,445,0.9132584269662921,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,1,42,Corrected 16/64,5,445,0.9191011235955056,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,1,42,Corrected 24/64,5,445,0.8840449438202247,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,1,42,Seasonal baseline,5,445,0.9146067415730337,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,1,42,Corrected 16/48,6,445,0.9475655430711611,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,1,42,Corrected 16/64,6,445,0.9569288389513109,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,1,42,Corrected 24/64,6,445,0.950561797752809,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,1,42,Seasonal baseline,6,445,0.9764044943820225,last six months of 2023,True
+sudden_persistent_step,water_jump,3,1,42,Corrected 16/48,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_jump,3,1,42,Corrected 16/64,5,445,0.9991011235955056,last six months of 2023,True
+sudden_persistent_step,water_jump,3,1,42,Corrected 24/64,5,445,0.9919101123595505,last six months of 2023,True
+sudden_persistent_step,water_jump,3,1,42,Seasonal baseline,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,1,1,42,Corrected 16/48,6,445,0.80187265917603,last six months of 2023,True
+sudden_persistent_step,water_drop,1,1,42,Corrected 16/64,6,445,0.8378277153558052,last six months of 2023,True
+sudden_persistent_step,water_drop,1,1,42,Corrected 24/64,6,445,0.6955056179775281,last six months of 2023,True
+sudden_persistent_step,water_drop,1,1,42,Seasonal baseline,6,445,0.8872659176029963,last six months of 2023,True
+sudden_persistent_step,water_jump,1,1,42,Corrected 16/48,6,445,0.899625468164794,last six months of 2023,True
+sudden_persistent_step,water_jump,1,1,42,Corrected 16/64,6,445,0.8561797752808988,last six months of 2023,True
+sudden_persistent_step,water_jump,1,1,42,Corrected 24/64,6,445,0.8591760299625468,last six months of 2023,True
+sudden_persistent_step,water_jump,1,1,42,Seasonal baseline,6,445,0.852434456928839,last six months of 2023,True
+sudden_persistent_step,water_jump,2,1,42,Corrected 16/48,5,445,0.978876404494382,last six months of 2023,True
+sudden_persistent_step,water_jump,2,1,42,Corrected 16/64,5,445,0.9752808988764046,last six months of 2023,True
+sudden_persistent_step,water_jump,2,1,42,Corrected 24/64,5,445,0.9195505617977529,last six months of 2023,True
+sudden_persistent_step,water_jump,2,1,42,Seasonal baseline,5,445,0.9842696629213482,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,1,42,Corrected 16/48,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,1,42,Corrected 16/64,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,1,42,Corrected 24/64,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,1,42,Seasonal baseline,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,2,1,42,Corrected 16/48,5,445,0.9878651685393259,last six months of 2023,True
+sudden_persistent_step,water_drop,2,1,42,Corrected 16/64,5,445,0.9937078651685393,last six months of 2023,True
+sudden_persistent_step,water_drop,2,1,42,Corrected 24/64,5,445,0.962247191011236,last six months of 2023,True
+sudden_persistent_step,water_drop,2,1,42,Seasonal baseline,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,3,1,42,Corrected 16/48,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,3,1,42,Corrected 16/64,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,3,1,42,Corrected 24/64,6,445,0.9992509363295881,last six months of 2023,True
+sudden_persistent_step,water_drop,3,1,42,Seasonal baseline,6,445,1.0,last six months of 2023,True
+gradual_growth,water_growth,1,1,42,Corrected 16/48,17,445,0.5822868473231989,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,1,42,Corrected 16/64,17,445,0.5226701916721745,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,1,42,Corrected 24/64,17,445,0.5380039656311963,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,1,42,Seasonal baseline,17,445,0.6178453403833444,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,1,42,Corrected 16/48,16,445,0.7623595505617977,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,1,42,Corrected 16/64,16,445,0.7210674157303372,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,1,42,Corrected 24/64,16,445,0.5790730337078652,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,1,42,Seasonal baseline,16,445,0.8787921348314608,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,1,42,Corrected 16/48,16,445,0.952808988764045,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,1,42,Corrected 16/64,16,445,0.9306179775280898,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,1,42,Corrected 24/64,16,445,0.8030898876404494,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,1,42,Seasonal baseline,16,445,0.9752808988764045,linear ramp over last six months of 2023,True
+point_anomaly,water_jump,3,2,43,Corrected 16/48,5,445,0.9914606741573033,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,2,43,Corrected 16/48,5,445,0.9910112359550562,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,2,43,Corrected 16/48,5,445,0.7851685393258427,selected single month in 2023,True
+point_anomaly,water_jump,1,2,43,Corrected 16/48,6,445,0.5655430711610487,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,2,43,Corrected 16/48,6,445,0.950936329588015,selected single month in 2023,True
+point_anomaly,water_jump,2,2,43,Corrected 16/48,5,445,0.9631460674157303,selected single month in 2023,True
+point_anomaly,water_drop,1,2,43,Corrected 16/48,6,445,0.8913857677902621,selected single month in 2023,True
+point_anomaly,water_drop,3,2,43,Corrected 16/48,5,445,0.9869662921348314,selected single month in 2023,True
+point_anomaly,water_drop,2,2,43,Corrected 16/48,6,445,0.8704119850187266,selected single month in 2023,True
+point_anomaly,water_jump,3,2,43,Corrected 16/64,5,445,0.9887640449438202,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,2,43,Corrected 16/64,5,445,0.9730337078651685,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,2,43,Corrected 16/64,5,445,0.6984269662921349,selected single month in 2023,True
+point_anomaly,water_jump,1,2,43,Corrected 16/64,6,445,0.601498127340824,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,2,43,Corrected 16/64,6,445,0.9640449438202247,selected single month in 2023,True
+point_anomaly,water_jump,2,2,43,Corrected 16/64,5,445,0.9546067415730337,selected single month in 2023,True
+point_anomaly,water_drop,1,2,43,Corrected 16/64,6,445,0.8865168539325843,selected single month in 2023,True
+point_anomaly,water_drop,3,2,43,Corrected 16/64,5,445,0.9919101123595506,selected single month in 2023,True
+point_anomaly,water_drop,2,2,43,Corrected 16/64,6,445,0.9011235955056179,selected single month in 2023,True
+point_anomaly,water_jump,3,2,43,Corrected 24/64,5,445,0.9901123595505618,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,2,43,Corrected 24/64,5,445,0.9838202247191011,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,2,43,Corrected 24/64,5,445,0.6768539325842697,selected single month in 2023,True
+point_anomaly,water_jump,1,2,43,Corrected 24/64,6,445,0.702996254681648,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,2,43,Corrected 24/64,6,445,0.9539325842696629,selected single month in 2023,True
+point_anomaly,water_jump,2,2,43,Corrected 24/64,5,445,0.9523595505617978,selected single month in 2023,True
+point_anomaly,water_drop,1,2,43,Corrected 24/64,6,445,0.8554307116104869,selected single month in 2023,True
+point_anomaly,water_drop,3,2,43,Corrected 24/64,5,445,0.9910112359550561,selected single month in 2023,True
+point_anomaly,water_drop,2,2,43,Corrected 24/64,6,445,0.8898876404494382,selected single month in 2023,True
+point_anomaly,water_jump,3,2,43,Seasonal baseline,5,445,0.9743820224719101,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,2,43,Seasonal baseline,5,445,0.9923595505617977,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,2,43,Seasonal baseline,5,445,0.6377528089887641,selected single month in 2023,True
+point_anomaly,water_jump,1,2,43,Seasonal baseline,6,445,0.6865168539325842,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,2,43,Seasonal baseline,6,445,0.9400749063670412,selected single month in 2023,True
+point_anomaly,water_jump,2,2,43,Seasonal baseline,5,445,0.9667415730337079,selected single month in 2023,True
+point_anomaly,water_drop,1,2,43,Seasonal baseline,6,445,0.8737827715355806,selected single month in 2023,True
+point_anomaly,water_drop,3,2,43,Seasonal baseline,5,445,0.9910112359550561,selected single month in 2023,True
+point_anomaly,water_drop,2,2,43,Seasonal baseline,6,445,0.9213483146067416,selected single month in 2023,True
+sudden_persistent_step,water_jump,3,2,43,Corrected 16/48,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_jump,3,2,43,Corrected 16/64,5,445,0.9991011235955056,last six months of 2023,True
+sudden_persistent_step,water_jump,3,2,43,Corrected 24/64,5,445,0.9932584269662921,last six months of 2023,True
+sudden_persistent_step,water_jump,3,2,43,Seasonal baseline,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,2,43,Corrected 16/48,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,2,43,Corrected 16/64,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,2,43,Corrected 24/64,5,445,0.9995505617977528,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,2,43,Seasonal baseline,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,2,43,Corrected 16/48,5,445,0.7559550561797753,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,2,43,Corrected 16/64,5,445,0.7312359550561798,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,2,43,Corrected 24/64,5,445,0.7689887640449438,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,2,43,Seasonal baseline,5,445,0.8624719101123596,last six months of 2023,True
+sudden_persistent_step,water_jump,1,2,43,Corrected 16/48,6,445,0.7812734082397004,last six months of 2023,True
+sudden_persistent_step,water_jump,1,2,43,Corrected 16/64,6,445,0.7153558052434457,last six months of 2023,True
+sudden_persistent_step,water_jump,1,2,43,Corrected 24/64,6,445,0.6554307116104869,last six months of 2023,True
+sudden_persistent_step,water_jump,1,2,43,Seasonal baseline,6,445,0.8749063670411985,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,2,43,Corrected 16/48,6,445,0.9644194756554307,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,2,43,Corrected 16/64,6,445,0.9779026217228465,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,2,43,Corrected 24/64,6,445,0.9674157303370787,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,2,43,Seasonal baseline,6,445,0.9913857677902622,last six months of 2023,True
+sudden_persistent_step,water_jump,2,2,43,Corrected 16/48,5,445,0.969438202247191,last six months of 2023,True
+sudden_persistent_step,water_jump,2,2,43,Corrected 16/64,5,445,0.9564044943820225,last six months of 2023,True
+sudden_persistent_step,water_jump,2,2,43,Corrected 24/64,5,445,0.8507865168539326,last six months of 2023,True
+sudden_persistent_step,water_jump,2,2,43,Seasonal baseline,5,445,0.981123595505618,last six months of 2023,True
+sudden_persistent_step,water_drop,1,2,43,Corrected 16/48,6,445,0.8674157303370786,last six months of 2023,True
+sudden_persistent_step,water_drop,1,2,43,Corrected 16/64,6,445,0.8782771535580525,last six months of 2023,True
+sudden_persistent_step,water_drop,1,2,43,Corrected 24/64,6,445,0.8449438202247191,last six months of 2023,True
+sudden_persistent_step,water_drop,1,2,43,Seasonal baseline,6,445,0.8801498127340824,last six months of 2023,True
+sudden_persistent_step,water_drop,3,2,43,Corrected 16/48,5,445,0.9986516853932584,last six months of 2023,True
+sudden_persistent_step,water_drop,3,2,43,Corrected 16/64,5,445,0.9995505617977528,last six months of 2023,True
+sudden_persistent_step,water_drop,3,2,43,Corrected 24/64,5,445,0.9964044943820225,last six months of 2023,True
+sudden_persistent_step,water_drop,3,2,43,Seasonal baseline,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,2,2,43,Corrected 16/48,6,445,0.9767790262172285,last six months of 2023,True
+sudden_persistent_step,water_drop,2,2,43,Corrected 16/64,6,445,0.9842696629213483,last six months of 2023,True
+sudden_persistent_step,water_drop,2,2,43,Corrected 24/64,6,445,0.9441947565543071,last six months of 2023,True
+sudden_persistent_step,water_drop,2,2,43,Seasonal baseline,6,445,0.9906367041198503,last six months of 2023,True
+gradual_growth,water_growth,1,2,43,Corrected 16/48,17,445,0.5881031064111037,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,2,43,Corrected 16/64,17,445,0.5481824190350297,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,2,43,Corrected 24/64,17,445,0.5146067415730338,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,2,43,Seasonal baseline,17,445,0.6152015862524784,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,2,43,Corrected 16/48,17,445,0.840846001321877,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,2,43,Corrected 16/64,17,445,0.7994712491738268,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,2,43,Corrected 24/64,17,445,0.6851288830138798,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,2,43,Seasonal baseline,17,445,0.8935888962326504,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,2,43,Corrected 16/48,15,445,0.955505617977528,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,2,43,Corrected 16/64,15,445,0.9412734082397004,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,2,43,Corrected 24/64,15,445,0.8334082397003746,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,2,43,Seasonal baseline,15,445,0.9788764044943821,linear ramp over last six months of 2023,True
+point_anomaly,water_jump,1,3,44,Corrected 16/48,6,445,0.6254681647940076,selected single month in 2023,True
+point_anomaly,water_drop,3,3,44,Corrected 16/48,5,445,0.9851685393258427,selected single month in 2023,True
+point_anomaly,water_drop,2,3,44,Corrected 16/48,6,445,0.9730337078651685,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,3,44,Corrected 16/48,5,445,0.992808988764045,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,3,44,Corrected 16/48,5,445,0.9608988764044945,selected single month in 2023,True
+point_anomaly,water_drop,1,3,44,Corrected 16/48,5,445,0.8224719101123596,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,3,44,Corrected 16/48,6,445,0.6827715355805244,selected single month in 2023,True
+point_anomaly,water_jump,3,3,44,Corrected 16/48,6,445,0.9887640449438202,selected single month in 2023,True
+point_anomaly,water_jump,2,3,44,Corrected 16/48,5,445,0.9725842696629213,selected single month in 2023,True
+point_anomaly,water_jump,1,3,44,Corrected 16/64,6,445,0.6977528089887641,selected single month in 2023,True
+point_anomaly,water_drop,3,3,44,Corrected 16/64,5,445,0.9685393258426966,selected single month in 2023,True
+point_anomaly,water_drop,2,3,44,Corrected 16/64,6,445,0.9666666666666667,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,3,44,Corrected 16/64,5,445,0.9919101123595505,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,3,44,Corrected 16/64,5,445,0.9577528089887641,selected single month in 2023,True
+point_anomaly,water_drop,1,3,44,Corrected 16/64,5,445,0.7820224719101123,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,3,44,Corrected 16/64,6,445,0.7355805243445693,selected single month in 2023,True
+point_anomaly,water_jump,3,3,44,Corrected 16/64,6,445,0.9880149812734083,selected single month in 2023,True
+point_anomaly,water_jump,2,3,44,Corrected 16/64,5,445,0.9739325842696629,selected single month in 2023,True
+point_anomaly,water_jump,1,3,44,Corrected 24/64,6,445,0.7355805243445692,selected single month in 2023,True
+point_anomaly,water_drop,3,3,44,Corrected 24/64,5,445,0.9689887640449438,selected single month in 2023,True
+point_anomaly,water_drop,2,3,44,Corrected 24/64,6,445,0.9580524344569288,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,3,44,Corrected 24/64,5,445,0.9901123595505618,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,3,44,Corrected 24/64,5,445,0.9586516853932584,selected single month in 2023,True
+point_anomaly,water_drop,1,3,44,Corrected 24/64,5,445,0.7883146067415729,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,3,44,Corrected 24/64,6,445,0.6329588014981273,selected single month in 2023,True
+point_anomaly,water_jump,3,3,44,Corrected 24/64,6,445,0.9872659176029963,selected single month in 2023,True
+point_anomaly,water_jump,2,3,44,Corrected 24/64,5,445,0.967191011235955,selected single month in 2023,True
+point_anomaly,water_jump,1,3,44,Seasonal baseline,6,445,0.5790262172284644,selected single month in 2023,True
+point_anomaly,water_drop,3,3,44,Seasonal baseline,5,445,0.9685393258426966,selected single month in 2023,True
+point_anomaly,water_drop,2,3,44,Seasonal baseline,6,445,0.9707865168539326,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,3,44,Seasonal baseline,5,445,0.9932584269662921,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,3,44,Seasonal baseline,5,445,0.9348314606741572,selected single month in 2023,True
+point_anomaly,water_drop,1,3,44,Seasonal baseline,5,445,0.830561797752809,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,3,44,Seasonal baseline,6,445,0.7584269662921349,selected single month in 2023,True
+point_anomaly,water_jump,3,3,44,Seasonal baseline,6,445,0.9895131086142321,selected single month in 2023,True
+point_anomaly,water_jump,2,3,44,Seasonal baseline,5,445,0.9748314606741573,selected single month in 2023,True
+sudden_persistent_step,water_jump,1,3,44,Corrected 16/48,6,445,0.7337078651685394,last six months of 2023,True
+sudden_persistent_step,water_jump,1,3,44,Corrected 16/64,6,445,0.6943820224719102,last six months of 2023,True
+sudden_persistent_step,water_jump,1,3,44,Corrected 24/64,6,445,0.5666666666666667,last six months of 2023,True
+sudden_persistent_step,water_jump,1,3,44,Seasonal baseline,6,445,0.7820224719101123,last six months of 2023,True
+sudden_persistent_step,water_drop,3,3,44,Corrected 16/48,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,3,3,44,Corrected 16/64,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,3,3,44,Corrected 24/64,5,445,0.9986516853932584,last six months of 2023,True
+sudden_persistent_step,water_drop,3,3,44,Seasonal baseline,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,2,3,44,Corrected 16/48,6,445,0.9842696629213483,last six months of 2023,True
+sudden_persistent_step,water_drop,2,3,44,Corrected 16/64,6,445,0.9880149812734083,last six months of 2023,True
+sudden_persistent_step,water_drop,2,3,44,Corrected 24/64,6,445,0.9745318352059925,last six months of 2023,True
+sudden_persistent_step,water_drop,2,3,44,Seasonal baseline,6,445,0.9913857677902621,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,3,44,Corrected 16/48,5,445,0.9991011235955056,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,3,44,Corrected 16/64,5,445,0.9986516853932584,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,3,44,Corrected 24/64,5,445,0.9991011235955056,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,3,44,Seasonal baseline,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,3,44,Corrected 16/48,5,445,0.9883146067415731,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,3,44,Corrected 16/64,5,445,0.9950561797752808,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,3,44,Corrected 24/64,5,445,0.9878651685393259,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,3,44,Seasonal baseline,5,445,0.9986516853932584,last six months of 2023,True
+sudden_persistent_step,water_drop,1,3,44,Corrected 16/48,5,445,0.8215730337078652,last six months of 2023,True
+sudden_persistent_step,water_drop,1,3,44,Corrected 16/64,5,445,0.8570786516853933,last six months of 2023,True
+sudden_persistent_step,water_drop,1,3,44,Corrected 24/64,5,445,0.7537078651685393,last six months of 2023,True
+sudden_persistent_step,water_drop,1,3,44,Seasonal baseline,5,445,0.891685393258427,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,3,44,Corrected 16/48,6,445,0.8531835205992508,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,3,44,Corrected 16/64,6,445,0.8292134831460675,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,3,44,Corrected 24/64,6,445,0.8314606741573034,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,3,44,Seasonal baseline,6,445,0.9314606741573034,last six months of 2023,True
+sudden_persistent_step,water_jump,3,3,44,Corrected 16/48,6,445,0.9988764044943821,last six months of 2023,True
+sudden_persistent_step,water_jump,3,3,44,Corrected 16/64,6,445,0.99812734082397,last six months of 2023,True
+sudden_persistent_step,water_jump,3,3,44,Corrected 24/64,6,445,0.9895131086142323,last six months of 2023,True
+sudden_persistent_step,water_jump,3,3,44,Seasonal baseline,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_jump,2,3,44,Corrected 16/48,5,445,0.978876404494382,last six months of 2023,True
+sudden_persistent_step,water_jump,2,3,44,Corrected 16/64,5,445,0.9743820224719101,last six months of 2023,True
+sudden_persistent_step,water_jump,2,3,44,Corrected 24/64,5,445,0.9195505617977527,last six months of 2023,True
+sudden_persistent_step,water_jump,2,3,44,Seasonal baseline,5,445,0.9950561797752809,last six months of 2023,True
+gradual_growth,water_growth,1,3,44,Corrected 16/48,17,445,0.5595505617977528,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,3,44,Corrected 16/64,17,445,0.49517514871116985,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,3,44,Corrected 24/64,17,445,0.45895571711830796,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,3,44,Seasonal baseline,17,445,0.572769332452082,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,3,44,Corrected 16/48,16,445,0.7757022471910113,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,3,44,Corrected 16/64,16,445,0.7230337078651685,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,3,44,Corrected 24/64,16,445,0.5844101123595505,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,3,44,Seasonal baseline,16,445,0.8556179775280899,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,3,44,Corrected 16/48,16,445,0.9542134831460674,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,3,44,Corrected 16/64,16,445,0.9377808988764045,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,3,44,Corrected 24/64,16,445,0.8453651685393259,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,3,44,Seasonal baseline,16,445,0.9793539325842696,linear ramp over last six months of 2023,True
+point_anomaly,water_drop,3,4,45,Corrected 16/48,6,445,0.9764044943820225,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,4,45,Corrected 16/48,6,445,0.9898876404494381,selected single month in 2023,True
+point_anomaly,water_jump,2,4,45,Corrected 16/48,5,445,0.861123595505618,selected single month in 2023,True
+point_anomaly,water_drop,2,4,45,Corrected 16/48,6,445,0.9617977528089888,selected single month in 2023,True
+point_anomaly,water_jump,3,4,45,Corrected 16/48,5,445,0.9991011235955056,selected single month in 2023,True
+point_anomaly,water_drop,1,4,45,Corrected 16/48,5,445,0.7761797752808989,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,4,45,Corrected 16/48,5,445,0.7141573033707865,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,4,45,Corrected 16/48,6,445,0.9509363295880149,selected single month in 2023,True
+point_anomaly,water_jump,1,4,45,Corrected 16/48,5,445,0.649438202247191,selected single month in 2023,True
+point_anomaly,water_drop,3,4,45,Corrected 16/64,6,445,0.9823970037453184,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,4,45,Corrected 16/64,6,445,0.9910112359550561,selected single month in 2023,True
+point_anomaly,water_jump,2,4,45,Corrected 16/64,5,445,0.851685393258427,selected single month in 2023,True
+point_anomaly,water_drop,2,4,45,Corrected 16/64,6,445,0.9876404494382022,selected single month in 2023,True
+point_anomaly,water_jump,3,4,45,Corrected 16/64,5,445,0.9986516853932584,selected single month in 2023,True
+point_anomaly,water_drop,1,4,45,Corrected 16/64,5,445,0.7928089887640448,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,4,45,Corrected 16/64,5,445,0.7343820224719101,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,4,45,Corrected 16/64,6,445,0.952059925093633,selected single month in 2023,True
+point_anomaly,water_jump,1,4,45,Corrected 16/64,5,445,0.6876404494382022,selected single month in 2023,True
+point_anomaly,water_drop,3,4,45,Corrected 24/64,6,445,0.9767790262172285,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,4,45,Corrected 24/64,6,445,0.996629213483146,selected single month in 2023,True
+point_anomaly,water_jump,2,4,45,Corrected 24/64,5,445,0.828314606741573,selected single month in 2023,True
+point_anomaly,water_drop,2,4,45,Corrected 24/64,6,445,0.9539325842696629,selected single month in 2023,True
+point_anomaly,water_jump,3,4,45,Corrected 24/64,5,445,1.0,selected single month in 2023,True
+point_anomaly,water_drop,1,4,45,Corrected 24/64,5,445,0.8044943820224719,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,4,45,Corrected 24/64,5,445,0.7285393258426967,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,4,45,Corrected 24/64,6,445,0.9217228464419476,selected single month in 2023,True
+point_anomaly,water_jump,1,4,45,Corrected 24/64,5,445,0.7087640449438202,selected single month in 2023,True
+point_anomaly,water_drop,3,4,45,Seasonal baseline,6,445,0.9752808988764045,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,4,45,Seasonal baseline,6,445,0.9872659176029962,selected single month in 2023,True
+point_anomaly,water_jump,2,4,45,Seasonal baseline,5,445,0.9582022471910113,selected single month in 2023,True
+point_anomaly,water_drop,2,4,45,Seasonal baseline,6,445,0.9606741573033707,selected single month in 2023,True
+point_anomaly,water_jump,3,4,45,Seasonal baseline,5,445,0.9932584269662921,selected single month in 2023,True
+point_anomaly,water_drop,1,4,45,Seasonal baseline,5,445,0.7411235955056179,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,4,45,Seasonal baseline,5,445,0.7208988764044943,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,4,45,Seasonal baseline,6,445,0.9584269662921349,selected single month in 2023,True
+point_anomaly,water_jump,1,4,45,Seasonal baseline,5,445,0.7096629213483145,selected single month in 2023,True
+sudden_persistent_step,water_drop,3,4,45,Corrected 16/48,6,445,0.999625468164794,last six months of 2023,True
+sudden_persistent_step,water_drop,3,4,45,Corrected 16/64,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,3,4,45,Corrected 24/64,6,445,0.99625468164794,last six months of 2023,True
+sudden_persistent_step,water_drop,3,4,45,Seasonal baseline,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,4,45,Corrected 16/48,6,445,0.9985018726591761,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,4,45,Corrected 16/64,6,445,0.999625468164794,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,4,45,Corrected 24/64,6,445,0.9985018726591761,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,4,45,Seasonal baseline,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_jump,2,4,45,Corrected 16/48,5,445,0.9640449438202248,last six months of 2023,True
+sudden_persistent_step,water_jump,2,4,45,Corrected 16/64,5,445,0.9465168539325842,last six months of 2023,True
+sudden_persistent_step,water_jump,2,4,45,Corrected 24/64,5,445,0.8647191011235955,last six months of 2023,True
+sudden_persistent_step,water_jump,2,4,45,Seasonal baseline,5,445,0.9685393258426966,last six months of 2023,True
+sudden_persistent_step,water_drop,2,4,45,Corrected 16/48,6,445,0.9625468164794008,last six months of 2023,True
+sudden_persistent_step,water_drop,2,4,45,Corrected 16/64,6,445,0.9820224719101123,last six months of 2023,True
+sudden_persistent_step,water_drop,2,4,45,Corrected 24/64,6,445,0.9359550561797753,last six months of 2023,True
+sudden_persistent_step,water_drop,2,4,45,Seasonal baseline,6,445,0.9928838951310862,last six months of 2023,True
+sudden_persistent_step,water_jump,3,4,45,Corrected 16/48,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_jump,3,4,45,Corrected 16/64,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_jump,3,4,45,Corrected 24/64,5,445,0.9968539325842696,last six months of 2023,True
+sudden_persistent_step,water_jump,3,4,45,Seasonal baseline,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,1,4,45,Corrected 16/48,5,445,0.8435955056179775,last six months of 2023,True
+sudden_persistent_step,water_drop,1,4,45,Corrected 16/64,5,445,0.8835955056179775,last six months of 2023,True
+sudden_persistent_step,water_drop,1,4,45,Corrected 24/64,5,445,0.7267415730337079,last six months of 2023,True
+sudden_persistent_step,water_drop,1,4,45,Seasonal baseline,5,445,0.9042696629213484,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,4,45,Corrected 16/48,5,445,0.8400000000000001,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,4,45,Corrected 16/64,5,445,0.8489887640449438,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,4,45,Corrected 24/64,5,445,0.8179775280898877,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,4,45,Seasonal baseline,5,445,0.8773033707865168,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,4,45,Corrected 16/48,6,445,0.9801498127340824,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,4,45,Corrected 16/64,6,445,0.9865168539325844,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,4,45,Corrected 24/64,6,445,0.9674157303370786,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,4,45,Seasonal baseline,6,445,0.9970037453183521,last six months of 2023,True
+sudden_persistent_step,water_jump,1,4,45,Corrected 16/48,5,445,0.7537078651685393,last six months of 2023,True
+sudden_persistent_step,water_jump,1,4,45,Corrected 16/64,5,445,0.7734831460674157,last six months of 2023,True
+sudden_persistent_step,water_jump,1,4,45,Corrected 24/64,5,445,0.6799999999999999,last six months of 2023,True
+sudden_persistent_step,water_jump,1,4,45,Seasonal baseline,5,445,0.7694382022471911,last six months of 2023,True
+gradual_growth,water_growth,1,4,45,Corrected 16/48,15,445,0.5712359550561797,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,4,45,Corrected 16/64,15,445,0.4999250936329588,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,4,45,Corrected 24/64,15,445,0.4295131086142322,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,4,45,Seasonal baseline,15,445,0.5379775280898877,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,4,45,Corrected 16/48,17,445,0.772372769332452,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,4,45,Corrected 16/64,17,445,0.7031064111037674,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,4,45,Corrected 24/64,17,445,0.561004626569729,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,4,45,Seasonal baseline,17,445,0.8507600793126239,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,4,45,Corrected 16/48,17,445,0.9450099140779907,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,4,45,Corrected 16/64,17,445,0.9282220753469927,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,4,45,Corrected 24/64,17,445,0.8010575016523463,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,4,45,Seasonal baseline,17,445,0.9744877726371447,linear ramp over last six months of 2023,True
+point_anomaly,water_jump,2,5,46,Corrected 16/48,6,445,0.9344569288389514,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,5,46,Corrected 16/48,5,445,0.988314606741573,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,5,46,Corrected 16/48,5,445,0.9685393258426966,selected single month in 2023,True
+point_anomaly,water_jump,3,5,46,Corrected 16/48,5,445,0.9919101123595505,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,5,46,Corrected 16/48,6,445,0.7003745318352059,selected single month in 2023,True
+point_anomaly,water_drop,2,5,46,Corrected 16/48,5,445,0.9829213483146068,selected single month in 2023,True
+point_anomaly,water_jump,1,5,46,Corrected 16/48,6,445,0.7007490636704119,selected single month in 2023,True
+point_anomaly,water_drop,1,5,46,Corrected 16/48,6,445,0.7913857677902622,selected single month in 2023,True
+point_anomaly,water_drop,3,5,46,Corrected 16/48,5,445,0.9928089887640449,selected single month in 2023,True
+point_anomaly,water_jump,2,5,46,Corrected 16/64,6,445,0.9561797752808988,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,5,46,Corrected 16/64,5,445,0.9887640449438203,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,5,46,Corrected 16/64,5,445,0.9330337078651685,selected single month in 2023,True
+point_anomaly,water_jump,3,5,46,Corrected 16/64,5,445,0.9932584269662921,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,5,46,Corrected 16/64,6,445,0.6662921348314607,selected single month in 2023,True
+point_anomaly,water_drop,2,5,46,Corrected 16/64,5,445,0.9815730337078652,selected single month in 2023,True
+point_anomaly,water_jump,1,5,46,Corrected 16/64,6,445,0.7078651685393258,selected single month in 2023,True
+point_anomaly,water_drop,1,5,46,Corrected 16/64,6,445,0.7861423220973782,selected single month in 2023,True
+point_anomaly,water_drop,3,5,46,Corrected 16/64,5,445,0.9946067415730336,selected single month in 2023,True
+point_anomaly,water_jump,2,5,46,Corrected 24/64,6,445,0.9322097378277154,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,5,46,Corrected 24/64,5,445,0.9757303370786516,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,5,46,Corrected 24/64,5,445,0.9451685393258427,selected single month in 2023,True
+point_anomaly,water_jump,3,5,46,Corrected 24/64,5,445,0.9914606741573034,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,5,46,Corrected 24/64,6,445,0.6692883895131085,selected single month in 2023,True
+point_anomaly,water_drop,2,5,46,Corrected 24/64,5,445,0.9829213483146068,selected single month in 2023,True
+point_anomaly,water_jump,1,5,46,Corrected 24/64,6,445,0.6876404494382022,selected single month in 2023,True
+point_anomaly,water_drop,1,5,46,Corrected 24/64,6,445,0.7872659176029961,selected single month in 2023,True
+point_anomaly,water_drop,3,5,46,Corrected 24/64,5,445,0.9919101123595505,selected single month in 2023,True
+point_anomaly,water_jump,2,5,46,Seasonal baseline,6,445,0.9123595505617977,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,5,46,Seasonal baseline,5,445,0.9838202247191011,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,5,46,Seasonal baseline,5,445,0.952808988764045,selected single month in 2023,True
+point_anomaly,water_jump,3,5,46,Seasonal baseline,5,445,0.9914606741573033,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,5,46,Seasonal baseline,6,445,0.6355805243445694,selected single month in 2023,True
+point_anomaly,water_drop,2,5,46,Seasonal baseline,5,445,0.9815730337078651,selected single month in 2023,True
+point_anomaly,water_jump,1,5,46,Seasonal baseline,6,445,0.6659176029962547,selected single month in 2023,True
+point_anomaly,water_drop,1,5,46,Seasonal baseline,6,445,0.7187265917602996,selected single month in 2023,True
+point_anomaly,water_drop,3,5,46,Seasonal baseline,5,445,0.9910112359550561,selected single month in 2023,True
+sudden_persistent_step,water_jump,2,5,46,Corrected 16/48,6,445,0.9749063670411985,last six months of 2023,True
+sudden_persistent_step,water_jump,2,5,46,Corrected 16/64,6,445,0.9666666666666667,last six months of 2023,True
+sudden_persistent_step,water_jump,2,5,46,Corrected 24/64,6,445,0.9146067415730338,last six months of 2023,True
+sudden_persistent_step,water_jump,2,5,46,Seasonal baseline,6,445,0.9734082397003745,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,5,46,Corrected 16/48,5,445,0.9986516853932584,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,5,46,Corrected 16/64,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,5,46,Corrected 24/64,5,445,0.9995505617977528,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,5,46,Seasonal baseline,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,5,46,Corrected 16/48,5,445,0.9842696629213483,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,5,46,Corrected 16/64,5,445,0.9838202247191011,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,5,46,Corrected 24/64,5,445,0.9680898876404495,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,5,46,Seasonal baseline,5,445,0.9914606741573033,last six months of 2023,True
+sudden_persistent_step,water_jump,3,5,46,Corrected 16/48,5,445,0.9986516853932584,last six months of 2023,True
+sudden_persistent_step,water_jump,3,5,46,Corrected 16/64,5,445,0.9982022471910111,last six months of 2023,True
+sudden_persistent_step,water_jump,3,5,46,Corrected 24/64,5,445,0.9919101123595506,last six months of 2023,True
+sudden_persistent_step,water_jump,3,5,46,Seasonal baseline,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,5,46,Corrected 16/48,6,445,0.8546816479400748,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,5,46,Corrected 16/64,6,445,0.8280898876404494,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,5,46,Corrected 24/64,6,445,0.8157303370786517,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,5,46,Seasonal baseline,6,445,0.9213483146067416,last six months of 2023,True
+sudden_persistent_step,water_drop,2,5,46,Corrected 16/48,5,445,0.9820224719101124,last six months of 2023,True
+sudden_persistent_step,water_drop,2,5,46,Corrected 16/64,5,445,0.990561797752809,last six months of 2023,True
+sudden_persistent_step,water_drop,2,5,46,Corrected 24/64,5,445,0.9617977528089888,last six months of 2023,True
+sudden_persistent_step,water_drop,2,5,46,Seasonal baseline,5,445,0.9955056179775281,last six months of 2023,True
+sudden_persistent_step,water_jump,1,5,46,Corrected 16/48,6,445,0.7614232209737827,last six months of 2023,True
+sudden_persistent_step,water_jump,1,5,46,Corrected 16/64,6,445,0.5921348314606741,last six months of 2023,True
+sudden_persistent_step,water_jump,1,5,46,Corrected 24/64,6,445,0.5449438202247191,last six months of 2023,True
+sudden_persistent_step,water_jump,1,5,46,Seasonal baseline,6,445,0.7846441947565543,last six months of 2023,True
+sudden_persistent_step,water_drop,1,5,46,Corrected 16/48,6,445,0.8164794007490637,last six months of 2023,True
+sudden_persistent_step,water_drop,1,5,46,Corrected 16/64,6,445,0.8906367041198502,last six months of 2023,True
+sudden_persistent_step,water_drop,1,5,46,Corrected 24/64,6,445,0.6943820224719102,last six months of 2023,True
+sudden_persistent_step,water_drop,1,5,46,Seasonal baseline,6,445,0.898876404494382,last six months of 2023,True
+sudden_persistent_step,water_drop,3,5,46,Corrected 16/48,5,445,0.9991011235955056,last six months of 2023,True
+sudden_persistent_step,water_drop,3,5,46,Corrected 16/64,5,445,0.9995505617977528,last six months of 2023,True
+sudden_persistent_step,water_drop,3,5,46,Corrected 24/64,5,445,0.9982022471910112,last six months of 2023,True
+sudden_persistent_step,water_drop,3,5,46,Seasonal baseline,5,445,1.0,last six months of 2023,True
+gradual_growth,water_growth,1,5,46,Corrected 16/48,18,445,0.6280898876404495,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,5,46,Corrected 16/64,18,445,0.5712858926342073,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,5,46,Corrected 24/64,18,445,0.5011235955056179,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,5,46,Seasonal baseline,18,445,0.678401997503121,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,5,46,Corrected 16/48,16,445,0.8008426966292135,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,5,46,Corrected 16/64,16,445,0.740870786516854,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,5,46,Corrected 24/64,16,445,0.596629213483146,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,5,46,Seasonal baseline,16,445,0.8553370786516853,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,5,46,Corrected 16/48,15,445,0.9438202247191012,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,5,46,Corrected 16/64,15,445,0.9423220973782771,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,5,46,Corrected 24/64,15,445,0.861123595505618,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,5,46,Seasonal baseline,15,445,0.969438202247191,linear ramp over last six months of 2023,True
+point_anomaly,vv_vh_shift,2,6,47,Corrected 16/48,5,445,0.9752808988764045,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,6,47,Corrected 16/48,5,445,0.9950561797752808,selected single month in 2023,True
+point_anomaly,water_drop,3,6,47,Corrected 16/48,6,445,0.9962546816479401,selected single month in 2023,True
+point_anomaly,water_jump,1,6,47,Corrected 16/48,6,445,0.7288389513108615,selected single month in 2023,True
+point_anomaly,water_jump,2,6,47,Corrected 16/48,5,445,0.9757303370786516,selected single month in 2023,True
+point_anomaly,water_jump,3,6,47,Corrected 16/48,5,445,0.8853932584269663,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,6,47,Corrected 16/48,6,445,0.7913857677902623,selected single month in 2023,True
+point_anomaly,water_drop,1,6,47,Corrected 16/48,5,445,0.8098876404494382,selected single month in 2023,True
+point_anomaly,water_drop,2,6,47,Corrected 16/48,6,445,0.9666666666666667,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,6,47,Corrected 16/64,5,445,0.9721348314606741,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,6,47,Corrected 16/64,5,445,0.995505617977528,selected single month in 2023,True
+point_anomaly,water_drop,3,6,47,Corrected 16/64,6,445,0.9973782771535581,selected single month in 2023,True
+point_anomaly,water_jump,1,6,47,Corrected 16/64,6,445,0.7636704119850187,selected single month in 2023,True
+point_anomaly,water_jump,2,6,47,Corrected 16/64,5,445,0.9501123595505617,selected single month in 2023,True
+point_anomaly,water_jump,3,6,47,Corrected 16/64,5,445,0.9487640449438203,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,6,47,Corrected 16/64,6,445,0.7161048689138576,selected single month in 2023,True
+point_anomaly,water_drop,1,6,47,Corrected 16/64,5,445,0.797752808988764,selected single month in 2023,True
+point_anomaly,water_drop,2,6,47,Corrected 16/64,6,445,0.9685393258426966,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,6,47,Corrected 24/64,5,445,0.9402247191011236,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,6,47,Corrected 24/64,5,445,0.990561797752809,selected single month in 2023,True
+point_anomaly,water_drop,3,6,47,Corrected 24/64,6,445,0.9962546816479401,selected single month in 2023,True
+point_anomaly,water_jump,1,6,47,Corrected 24/64,6,445,0.7153558052434457,selected single month in 2023,True
+point_anomaly,water_jump,2,6,47,Corrected 24/64,5,445,0.9631460674157303,selected single month in 2023,True
+point_anomaly,water_jump,3,6,47,Corrected 24/64,5,445,0.9307865168539325,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,6,47,Corrected 24/64,6,445,0.7569288389513109,selected single month in 2023,True
+point_anomaly,water_drop,1,6,47,Corrected 24/64,5,445,0.8247191011235955,selected single month in 2023,True
+point_anomaly,water_drop,2,6,47,Corrected 24/64,6,445,0.9408239700374532,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,6,47,Seasonal baseline,5,445,0.9743820224719101,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,6,47,Seasonal baseline,5,445,0.9964044943820225,selected single month in 2023,True
+point_anomaly,water_drop,3,6,47,Seasonal baseline,6,445,0.9977528089887641,selected single month in 2023,True
+point_anomaly,water_jump,1,6,47,Seasonal baseline,6,445,0.5352059925093633,selected single month in 2023,True
+point_anomaly,water_jump,2,6,47,Seasonal baseline,5,445,0.971685393258427,selected single month in 2023,True
+point_anomaly,water_jump,3,6,47,Seasonal baseline,5,445,0.9649438202247191,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,6,47,Seasonal baseline,6,445,0.7355805243445692,selected single month in 2023,True
+point_anomaly,water_drop,1,6,47,Seasonal baseline,5,445,0.7928089887640449,selected single month in 2023,True
+point_anomaly,water_drop,2,6,47,Seasonal baseline,6,445,0.9531835205992509,selected single month in 2023,True
+sudden_persistent_step,vv_vh_shift,2,6,47,Corrected 16/48,5,445,0.9784269662921348,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,6,47,Corrected 16/64,5,445,0.9667415730337079,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,6,47,Corrected 24/64,5,445,0.971685393258427,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,6,47,Seasonal baseline,5,445,0.9914606741573033,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,6,47,Corrected 16/48,5,445,0.9995505617977528,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,6,47,Corrected 16/64,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,6,47,Corrected 24/64,5,445,0.9995505617977528,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,6,47,Seasonal baseline,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,3,6,47,Corrected 16/48,6,445,0.999625468164794,last six months of 2023,True
+sudden_persistent_step,water_drop,3,6,47,Corrected 16/64,6,445,0.999625468164794,last six months of 2023,True
+sudden_persistent_step,water_drop,3,6,47,Corrected 24/64,6,445,0.996629213483146,last six months of 2023,True
+sudden_persistent_step,water_drop,3,6,47,Seasonal baseline,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_jump,1,6,47,Corrected 16/48,6,445,0.851685393258427,last six months of 2023,True
+sudden_persistent_step,water_jump,1,6,47,Corrected 16/64,6,445,0.798501872659176,last six months of 2023,True
+sudden_persistent_step,water_jump,1,6,47,Corrected 24/64,6,445,0.7404494382022472,last six months of 2023,True
+sudden_persistent_step,water_jump,1,6,47,Seasonal baseline,6,445,0.8445692883895131,last six months of 2023,True
+sudden_persistent_step,water_jump,2,6,47,Corrected 16/48,5,445,0.9582022471910112,last six months of 2023,True
+sudden_persistent_step,water_jump,2,6,47,Corrected 16/64,5,445,0.948314606741573,last six months of 2023,True
+sudden_persistent_step,water_jump,2,6,47,Corrected 24/64,5,445,0.8930337078651686,last six months of 2023,True
+sudden_persistent_step,water_jump,2,6,47,Seasonal baseline,5,445,0.9761797752808989,last six months of 2023,True
+sudden_persistent_step,water_jump,3,6,47,Corrected 16/48,5,445,0.9991011235955056,last six months of 2023,True
+sudden_persistent_step,water_jump,3,6,47,Corrected 16/64,5,445,0.9991011235955056,last six months of 2023,True
+sudden_persistent_step,water_jump,3,6,47,Corrected 24/64,5,445,0.9932584269662921,last six months of 2023,True
+sudden_persistent_step,water_jump,3,6,47,Seasonal baseline,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,6,47,Corrected 16/48,6,445,0.8419475655430712,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,6,47,Corrected 16/64,6,445,0.8205992509363296,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,6,47,Corrected 24/64,6,445,0.8393258426966292,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,6,47,Seasonal baseline,6,445,0.8539325842696629,last six months of 2023,True
+sudden_persistent_step,water_drop,1,6,47,Corrected 16/48,5,445,0.8247191011235955,last six months of 2023,True
+sudden_persistent_step,water_drop,1,6,47,Corrected 16/64,5,445,0.8426966292134832,last six months of 2023,True
+sudden_persistent_step,water_drop,1,6,47,Corrected 24/64,5,445,0.7460674157303371,last six months of 2023,True
+sudden_persistent_step,water_drop,1,6,47,Seasonal baseline,5,445,0.8925842696629214,last six months of 2023,True
+sudden_persistent_step,water_drop,2,6,47,Corrected 16/48,6,445,0.9730337078651685,last six months of 2023,True
+sudden_persistent_step,water_drop,2,6,47,Corrected 16/64,6,445,0.9812734082397003,last six months of 2023,True
+sudden_persistent_step,water_drop,2,6,47,Corrected 24/64,6,445,0.9602996254681648,last six months of 2023,True
+sudden_persistent_step,water_drop,2,6,47,Seasonal baseline,6,445,0.9902621722846442,last six months of 2023,True
+gradual_growth,water_growth,1,6,47,Corrected 16/48,17,445,0.48129543952412424,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,6,47,Corrected 16/64,17,445,0.47296761401189685,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,6,47,Corrected 24/64,17,445,0.4342366159947125,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,6,47,Seasonal baseline,17,445,0.5614011896893589,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,6,47,Corrected 16/48,16,445,0.6745786516853933,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,6,47,Corrected 16/64,16,445,0.6109550561797753,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,6,47,Corrected 24/64,16,445,0.4316011235955056,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,6,47,Seasonal baseline,16,445,0.8235955056179776,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,6,47,Corrected 16/48,16,445,0.9185393258426967,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,6,47,Corrected 16/64,16,445,0.9047752808988765,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,6,47,Corrected 24/64,16,445,0.7834269662921347,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,6,47,Seasonal baseline,16,445,0.9650280898876404,linear ramp over last six months of 2023,True
+point_anomaly,vv_vh_shift,2,7,48,Corrected 16/48,5,445,0.7568539325842697,selected single month in 2023,True
+point_anomaly,water_drop,1,7,48,Corrected 16/48,6,445,0.7636704119850187,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,7,48,Corrected 16/48,5,445,0.6791011235955056,selected single month in 2023,True
+point_anomaly,water_drop,3,7,48,Corrected 16/48,6,445,0.9816479400749064,selected single month in 2023,True
+point_anomaly,water_jump,2,7,48,Corrected 16/48,5,445,0.9208988764044943,selected single month in 2023,True
+point_anomaly,water_jump,3,7,48,Corrected 16/48,6,445,0.9827715355805243,selected single month in 2023,True
+point_anomaly,water_drop,2,7,48,Corrected 16/48,5,445,0.9240449438202247,selected single month in 2023,True
+point_anomaly,water_jump,1,7,48,Corrected 16/48,6,445,0.7876404494382022,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,7,48,Corrected 16/48,5,445,0.9784269662921349,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,7,48,Corrected 16/64,5,445,0.7923595505617979,selected single month in 2023,True
+point_anomaly,water_drop,1,7,48,Corrected 16/64,6,445,0.8138576779026218,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,7,48,Corrected 16/64,5,445,0.6871910112359552,selected single month in 2023,True
+point_anomaly,water_drop,3,7,48,Corrected 16/64,6,445,0.9872659176029963,selected single month in 2023,True
+point_anomaly,water_jump,2,7,48,Corrected 16/64,5,445,0.9042696629213484,selected single month in 2023,True
+point_anomaly,water_jump,3,7,48,Corrected 16/64,6,445,0.9838951310861423,selected single month in 2023,True
+point_anomaly,water_drop,2,7,48,Corrected 16/64,5,445,0.9303370786516855,selected single month in 2023,True
+point_anomaly,water_jump,1,7,48,Corrected 16/64,6,445,0.8,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,7,48,Corrected 16/64,5,445,0.9766292134831461,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,7,48,Corrected 24/64,5,445,0.8256179775280899,selected single month in 2023,True
+point_anomaly,water_drop,1,7,48,Corrected 24/64,6,445,0.7838951310861424,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,7,48,Corrected 24/64,5,445,0.7334831460674157,selected single month in 2023,True
+point_anomaly,water_drop,3,7,48,Corrected 24/64,6,445,0.9805243445692884,selected single month in 2023,True
+point_anomaly,water_jump,2,7,48,Corrected 24/64,5,445,0.8966292134831461,selected single month in 2023,True
+point_anomaly,water_jump,3,7,48,Corrected 24/64,6,445,0.9820224719101124,selected single month in 2023,True
+point_anomaly,water_drop,2,7,48,Corrected 24/64,5,445,0.9348314606741573,selected single month in 2023,True
+point_anomaly,water_jump,1,7,48,Corrected 24/64,6,445,0.7588014981273408,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,7,48,Corrected 24/64,5,445,0.9838202247191011,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,7,48,Seasonal baseline,5,445,0.8835955056179775,selected single month in 2023,True
+point_anomaly,water_drop,1,7,48,Seasonal baseline,6,445,0.8044943820224719,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,7,48,Seasonal baseline,5,445,0.6215730337078652,selected single month in 2023,True
+point_anomaly,water_drop,3,7,48,Seasonal baseline,6,445,0.9872659176029963,selected single month in 2023,True
+point_anomaly,water_jump,2,7,48,Seasonal baseline,5,445,0.8997752808988764,selected single month in 2023,True
+point_anomaly,water_jump,3,7,48,Seasonal baseline,6,445,0.9898876404494382,selected single month in 2023,True
+point_anomaly,water_drop,2,7,48,Seasonal baseline,5,445,0.9568539325842697,selected single month in 2023,True
+point_anomaly,water_jump,1,7,48,Seasonal baseline,6,445,0.6955056179775281,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,7,48,Seasonal baseline,5,445,0.9712359550561798,selected single month in 2023,True
+sudden_persistent_step,vv_vh_shift,2,7,48,Corrected 16/48,5,445,0.9734831460674157,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,7,48,Corrected 16/64,5,445,0.9721348314606741,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,7,48,Corrected 24/64,5,445,0.9703370786516854,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,7,48,Seasonal baseline,5,445,0.9937078651685394,last six months of 2023,True
+sudden_persistent_step,water_drop,1,7,48,Corrected 16/48,6,445,0.7913857677902622,last six months of 2023,True
+sudden_persistent_step,water_drop,1,7,48,Corrected 16/64,6,445,0.8059925093632958,last six months of 2023,True
+sudden_persistent_step,water_drop,1,7,48,Corrected 24/64,6,445,0.6539325842696629,last six months of 2023,True
+sudden_persistent_step,water_drop,1,7,48,Seasonal baseline,6,445,0.8921348314606742,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,7,48,Corrected 16/48,5,445,0.9056179775280899,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,7,48,Corrected 16/64,5,445,0.8741573033707866,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,7,48,Corrected 24/64,5,445,0.8696629213483146,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,7,48,Seasonal baseline,5,445,0.903370786516854,last six months of 2023,True
+sudden_persistent_step,water_drop,3,7,48,Corrected 16/48,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,3,7,48,Corrected 16/64,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,3,7,48,Corrected 24/64,6,445,0.99812734082397,last six months of 2023,True
+sudden_persistent_step,water_drop,3,7,48,Seasonal baseline,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_jump,2,7,48,Corrected 16/48,5,445,0.9743820224719102,last six months of 2023,True
+sudden_persistent_step,water_jump,2,7,48,Corrected 16/64,5,445,0.9685393258426966,last six months of 2023,True
+sudden_persistent_step,water_jump,2,7,48,Corrected 24/64,5,445,0.8808988764044944,last six months of 2023,True
+sudden_persistent_step,water_jump,2,7,48,Seasonal baseline,5,445,0.9833707865168538,last six months of 2023,True
+sudden_persistent_step,water_jump,3,7,48,Corrected 16/48,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_jump,3,7,48,Corrected 16/64,6,445,0.9992509363295881,last six months of 2023,True
+sudden_persistent_step,water_jump,3,7,48,Corrected 24/64,6,445,0.9940074906367041,last six months of 2023,True
+sudden_persistent_step,water_jump,3,7,48,Seasonal baseline,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,2,7,48,Corrected 16/48,5,445,0.9784269662921349,last six months of 2023,True
+sudden_persistent_step,water_drop,2,7,48,Corrected 16/64,5,445,0.9892134831460675,last six months of 2023,True
+sudden_persistent_step,water_drop,2,7,48,Corrected 24/64,5,445,0.9510112359550561,last six months of 2023,True
+sudden_persistent_step,water_drop,2,7,48,Seasonal baseline,5,445,0.9955056179775281,last six months of 2023,True
+sudden_persistent_step,water_jump,1,7,48,Corrected 16/48,6,445,0.8670411985018727,last six months of 2023,True
+sudden_persistent_step,water_jump,1,7,48,Corrected 16/64,6,445,0.8460674157303371,last six months of 2023,True
+sudden_persistent_step,water_jump,1,7,48,Corrected 24/64,6,445,0.7539325842696629,last six months of 2023,True
+sudden_persistent_step,water_jump,1,7,48,Seasonal baseline,6,445,0.8307116104868913,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,7,48,Corrected 16/48,5,445,0.9995505617977528,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,7,48,Corrected 16/64,5,445,0.9991011235955056,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,7,48,Corrected 24/64,5,445,0.9986516853932584,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,7,48,Seasonal baseline,5,445,1.0,last six months of 2023,True
+gradual_growth,water_growth,1,7,48,Corrected 16/48,17,445,0.6014540647719762,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,7,48,Corrected 16/64,17,445,0.5678783873099802,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,7,48,Corrected 24/64,17,445,0.5633840052875082,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,7,48,Seasonal baseline,17,445,0.651685393258427,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,7,48,Corrected 16/48,15,445,0.8368539325842697,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,7,48,Corrected 16/64,15,445,0.7492134831460674,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,7,48,Corrected 24/64,15,445,0.6226217228464419,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,7,48,Seasonal baseline,15,445,0.8895880149812734,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,7,48,Corrected 16/48,17,445,0.9567746199603436,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,7,48,Corrected 16/64,17,445,0.9431592861863846,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,7,48,Corrected 24/64,17,445,0.8424322538003965,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,7,48,Seasonal baseline,17,445,0.9760740251156642,linear ramp over last six months of 2023,True
+point_anomaly,water_drop,3,8,49,Corrected 16/48,6,445,0.9872659176029963,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,8,49,Corrected 16/48,6,445,0.6419475655430711,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,8,49,Corrected 16/48,5,445,0.9896629213483146,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,8,49,Corrected 16/48,5,445,0.9761797752808989,selected single month in 2023,True
+point_anomaly,water_drop,1,8,49,Corrected 16/48,5,445,0.7734831460674159,selected single month in 2023,True
+point_anomaly,water_drop,2,8,49,Corrected 16/48,5,445,0.9658426966292135,selected single month in 2023,True
+point_anomaly,water_jump,2,8,49,Corrected 16/48,5,445,0.9164044943820224,selected single month in 2023,True
+point_anomaly,water_jump,1,8,49,Corrected 16/48,6,445,0.5883895131086142,selected single month in 2023,True
+point_anomaly,water_jump,3,8,49,Corrected 16/48,6,445,0.9835205992509364,selected single month in 2023,True
+point_anomaly,water_drop,3,8,49,Corrected 16/64,6,445,0.9868913857677903,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,8,49,Corrected 16/64,6,445,0.6756554307116105,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,8,49,Corrected 16/64,5,445,0.9914606741573033,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,8,49,Corrected 16/64,5,445,0.9815730337078652,selected single month in 2023,True
+point_anomaly,water_drop,1,8,49,Corrected 16/64,5,445,0.8220224719101124,selected single month in 2023,True
+point_anomaly,water_drop,2,8,49,Corrected 16/64,5,445,0.9725842696629213,selected single month in 2023,True
+point_anomaly,water_jump,2,8,49,Corrected 16/64,5,445,0.9312359550561797,selected single month in 2023,True
+point_anomaly,water_jump,1,8,49,Corrected 16/64,6,445,0.6479400749063671,selected single month in 2023,True
+point_anomaly,water_jump,3,8,49,Corrected 16/64,6,445,0.9767790262172285,selected single month in 2023,True
+point_anomaly,water_drop,3,8,49,Corrected 24/64,6,445,0.9868913857677902,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,8,49,Corrected 24/64,6,445,0.6868913857677903,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,8,49,Corrected 24/64,5,445,0.9932584269662921,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,8,49,Corrected 24/64,5,445,0.9676404494382022,selected single month in 2023,True
+point_anomaly,water_drop,1,8,49,Corrected 24/64,5,445,0.7721348314606742,selected single month in 2023,True
+point_anomaly,water_drop,2,8,49,Corrected 24/64,5,445,0.964494382022472,selected single month in 2023,True
+point_anomaly,water_jump,2,8,49,Corrected 24/64,5,445,0.9078651685393259,selected single month in 2023,True
+point_anomaly,water_jump,1,8,49,Corrected 24/64,6,445,0.5940074906367041,selected single month in 2023,True
+point_anomaly,water_jump,3,8,49,Corrected 24/64,6,445,0.9820224719101124,selected single month in 2023,True
+point_anomaly,water_drop,3,8,49,Seasonal baseline,6,445,0.9898876404494382,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,8,49,Seasonal baseline,6,445,0.7745318352059924,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,8,49,Seasonal baseline,5,445,0.9910112359550561,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,8,49,Seasonal baseline,5,445,0.9766292134831461,selected single month in 2023,True
+point_anomaly,water_drop,1,8,49,Seasonal baseline,5,445,0.6970786516853932,selected single month in 2023,True
+point_anomaly,water_drop,2,8,49,Seasonal baseline,5,445,0.9721348314606741,selected single month in 2023,True
+point_anomaly,water_jump,2,8,49,Seasonal baseline,5,445,0.9226966292134832,selected single month in 2023,True
+point_anomaly,water_jump,1,8,49,Seasonal baseline,6,445,0.802621722846442,selected single month in 2023,True
+point_anomaly,water_jump,3,8,49,Seasonal baseline,6,445,0.9838951310861423,selected single month in 2023,True
+sudden_persistent_step,water_drop,3,8,49,Corrected 16/48,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,3,8,49,Corrected 16/64,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,3,8,49,Corrected 24/64,6,445,0.9973782771535581,last six months of 2023,True
+sudden_persistent_step,water_drop,3,8,49,Seasonal baseline,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,8,49,Corrected 16/48,6,445,0.6767790262172285,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,8,49,Corrected 16/64,6,445,0.7071161048689139,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,8,49,Corrected 24/64,6,445,0.6696629213483146,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,8,49,Seasonal baseline,6,445,0.7561797752808989,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,8,49,Corrected 16/48,5,445,0.9986516853932584,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,8,49,Corrected 16/64,5,445,0.9986516853932584,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,8,49,Corrected 24/64,5,445,0.9986516853932584,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,8,49,Seasonal baseline,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,8,49,Corrected 16/48,5,445,0.9811235955056179,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,8,49,Corrected 16/64,5,445,0.9847191011235955,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,8,49,Corrected 24/64,5,445,0.9743820224719101,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,8,49,Seasonal baseline,5,445,0.9932584269662921,last six months of 2023,True
+sudden_persistent_step,water_drop,1,8,49,Corrected 16/48,5,445,0.7357303370786517,last six months of 2023,True
+sudden_persistent_step,water_drop,1,8,49,Corrected 16/64,5,445,0.8229213483146067,last six months of 2023,True
+sudden_persistent_step,water_drop,1,8,49,Corrected 24/64,5,445,0.7042696629213483,last six months of 2023,True
+sudden_persistent_step,water_drop,1,8,49,Seasonal baseline,5,445,0.8853932584269663,last six months of 2023,True
+sudden_persistent_step,water_drop,2,8,49,Corrected 16/48,5,445,0.9793258426966291,last six months of 2023,True
+sudden_persistent_step,water_drop,2,8,49,Corrected 16/64,5,445,0.9887640449438202,last six months of 2023,True
+sudden_persistent_step,water_drop,2,8,49,Corrected 24/64,5,445,0.9617977528089888,last six months of 2023,True
+sudden_persistent_step,water_drop,2,8,49,Seasonal baseline,5,445,0.9919101123595506,last six months of 2023,True
+sudden_persistent_step,water_jump,2,8,49,Corrected 16/48,5,445,0.9680898876404495,last six months of 2023,True
+sudden_persistent_step,water_jump,2,8,49,Corrected 16/64,5,445,0.9730337078651685,last six months of 2023,True
+sudden_persistent_step,water_jump,2,8,49,Corrected 24/64,5,445,0.9096629213483146,last six months of 2023,True
+sudden_persistent_step,water_jump,2,8,49,Seasonal baseline,5,445,0.9806741573033707,last six months of 2023,True
+sudden_persistent_step,water_jump,1,8,49,Corrected 16/48,6,445,0.7820224719101123,last six months of 2023,True
+sudden_persistent_step,water_jump,1,8,49,Corrected 16/64,6,445,0.7685393258426967,last six months of 2023,True
+sudden_persistent_step,water_jump,1,8,49,Corrected 24/64,6,445,0.6655430711610486,last six months of 2023,True
+sudden_persistent_step,water_jump,1,8,49,Seasonal baseline,6,445,0.8198501872659176,last six months of 2023,True
+sudden_persistent_step,water_jump,3,8,49,Corrected 16/48,6,445,0.99812734082397,last six months of 2023,True
+sudden_persistent_step,water_jump,3,8,49,Corrected 16/64,6,445,0.9973782771535581,last six months of 2023,True
+sudden_persistent_step,water_jump,3,8,49,Corrected 24/64,6,445,0.9838951310861423,last six months of 2023,True
+sudden_persistent_step,water_jump,3,8,49,Seasonal baseline,6,445,1.0,last six months of 2023,True
+gradual_growth,water_growth,1,8,49,Corrected 16/48,17,445,0.741044282881692,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,8,49,Corrected 16/64,17,445,0.6847323198942499,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,8,49,Corrected 24/64,17,445,0.6378056840713814,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,8,49,Seasonal baseline,17,445,0.7321877065432915,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,8,49,Corrected 16/48,15,445,0.8507865168539326,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,8,49,Corrected 16/64,15,445,0.7913108614232209,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,8,49,Corrected 24/64,15,445,0.6431460674157303,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,8,49,Seasonal baseline,15,445,0.8816479400749063,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,8,49,Corrected 16/48,17,445,0.9275611368142762,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,8,49,Corrected 16/64,17,445,0.9083939193654991,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,8,49,Corrected 24/64,17,445,0.7639127561136814,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,8,49,Seasonal baseline,17,445,0.9726371447455388,linear ramp over last six months of 2023,True
+point_anomaly,water_drop,2,9,50,Corrected 16/48,6,445,0.8947565543071161,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,9,50,Corrected 16/48,5,445,0.8862921348314606,selected single month in 2023,True
+point_anomaly,water_drop,1,9,50,Corrected 16/48,5,445,0.7573033707865169,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,9,50,Corrected 16/48,6,445,0.952808988764045,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,9,50,Corrected 16/48,6,445,0.9812734082397003,selected single month in 2023,True
+point_anomaly,water_jump,3,9,50,Corrected 16/48,5,445,0.9662921348314607,selected single month in 2023,True
+point_anomaly,water_jump,2,9,50,Corrected 16/48,5,445,0.9689887640449438,selected single month in 2023,True
+point_anomaly,water_drop,3,9,50,Corrected 16/48,6,445,0.9838951310861423,selected single month in 2023,True
+point_anomaly,water_jump,1,9,50,Corrected 16/48,5,445,0.7298876404494382,selected single month in 2023,True
+point_anomaly,water_drop,2,9,50,Corrected 16/64,6,445,0.9262172284644195,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,9,50,Corrected 16/64,5,445,0.858876404494382,selected single month in 2023,True
+point_anomaly,water_drop,1,9,50,Corrected 16/64,5,445,0.7712359550561798,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,9,50,Corrected 16/64,6,445,0.955805243445693,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,9,50,Corrected 16/64,6,445,0.9700374531835206,selected single month in 2023,True
+point_anomaly,water_jump,3,9,50,Corrected 16/64,5,445,0.9721348314606741,selected single month in 2023,True
+point_anomaly,water_jump,2,9,50,Corrected 16/64,5,445,0.9689887640449438,selected single month in 2023,True
+point_anomaly,water_drop,3,9,50,Corrected 16/64,6,445,0.9625468164794008,selected single month in 2023,True
+point_anomaly,water_jump,1,9,50,Corrected 16/64,5,445,0.7676404494382023,selected single month in 2023,True
+point_anomaly,water_drop,2,9,50,Corrected 24/64,6,445,0.8850187265917603,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,9,50,Corrected 24/64,5,445,0.8004494382022471,selected single month in 2023,True
+point_anomaly,water_drop,1,9,50,Corrected 24/64,5,445,0.7568539325842697,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,9,50,Corrected 24/64,6,445,0.954307116104869,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,9,50,Corrected 24/64,6,445,0.9625468164794008,selected single month in 2023,True
+point_anomaly,water_jump,3,9,50,Corrected 24/64,5,445,0.9712359550561798,selected single month in 2023,True
+point_anomaly,water_jump,2,9,50,Corrected 24/64,5,445,0.9676404494382023,selected single month in 2023,True
+point_anomaly,water_drop,3,9,50,Corrected 24/64,6,445,0.9794007490636705,selected single month in 2023,True
+point_anomaly,water_jump,1,9,50,Corrected 24/64,5,445,0.7146067415730337,selected single month in 2023,True
+point_anomaly,water_drop,2,9,50,Seasonal baseline,6,445,0.8415730337078652,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,9,50,Seasonal baseline,5,445,0.8400000000000001,selected single month in 2023,True
+point_anomaly,water_drop,1,9,50,Seasonal baseline,5,445,0.8337078651685392,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,9,50,Seasonal baseline,6,445,0.9273408239700376,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,9,50,Seasonal baseline,6,445,0.9760299625468165,selected single month in 2023,True
+point_anomaly,water_jump,3,9,50,Seasonal baseline,5,445,0.9779775280898877,selected single month in 2023,True
+point_anomaly,water_jump,2,9,50,Seasonal baseline,5,445,0.929438202247191,selected single month in 2023,True
+point_anomaly,water_drop,3,9,50,Seasonal baseline,6,445,0.9734082397003745,selected single month in 2023,True
+point_anomaly,water_jump,1,9,50,Seasonal baseline,5,445,0.5941573033707865,selected single month in 2023,True
+sudden_persistent_step,water_drop,2,9,50,Corrected 16/48,6,445,0.9730337078651685,last six months of 2023,True
+sudden_persistent_step,water_drop,2,9,50,Corrected 16/64,6,445,0.9831460674157304,last six months of 2023,True
+sudden_persistent_step,water_drop,2,9,50,Corrected 24/64,6,445,0.9097378277153558,last six months of 2023,True
+sudden_persistent_step,water_drop,2,9,50,Seasonal baseline,6,445,0.9928838951310861,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,9,50,Corrected 16/48,5,445,0.7689887640449438,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,9,50,Corrected 16/64,5,445,0.7604494382022472,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,9,50,Corrected 24/64,5,445,0.7213483146067416,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,9,50,Seasonal baseline,5,445,0.8584269662921349,last six months of 2023,True
+sudden_persistent_step,water_drop,1,9,50,Corrected 16/48,5,445,0.8323595505617977,last six months of 2023,True
+sudden_persistent_step,water_drop,1,9,50,Corrected 16/64,5,445,0.8417977528089888,last six months of 2023,True
+sudden_persistent_step,water_drop,1,9,50,Corrected 24/64,5,445,0.6624719101123595,last six months of 2023,True
+sudden_persistent_step,water_drop,1,9,50,Seasonal baseline,5,445,0.9029213483146068,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,9,50,Corrected 16/48,6,445,0.9670411985018726,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,9,50,Corrected 16/64,6,445,0.9745318352059925,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,9,50,Corrected 24/64,6,445,0.9617977528089887,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,9,50,Seasonal baseline,6,445,0.9831460674157303,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,9,50,Corrected 16/48,6,445,0.997003745318352,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,9,50,Corrected 16/64,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,9,50,Corrected 24/64,6,445,0.9992509363295881,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,9,50,Seasonal baseline,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_jump,3,9,50,Corrected 16/48,5,445,0.9995505617977528,last six months of 2023,True
+sudden_persistent_step,water_jump,3,9,50,Corrected 16/64,5,445,0.9991011235955056,last six months of 2023,True
+sudden_persistent_step,water_jump,3,9,50,Corrected 24/64,5,445,0.9932584269662922,last six months of 2023,True
+sudden_persistent_step,water_jump,3,9,50,Seasonal baseline,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_jump,2,9,50,Corrected 16/48,5,445,0.9667415730337079,last six months of 2023,True
+sudden_persistent_step,water_jump,2,9,50,Corrected 16/64,5,445,0.9541573033707865,last six months of 2023,True
+sudden_persistent_step,water_jump,2,9,50,Corrected 24/64,5,445,0.8970786516853932,last six months of 2023,True
+sudden_persistent_step,water_jump,2,9,50,Seasonal baseline,5,445,0.9838202247191011,last six months of 2023,True
+sudden_persistent_step,water_drop,3,9,50,Corrected 16/48,6,445,0.99812734082397,last six months of 2023,True
+sudden_persistent_step,water_drop,3,9,50,Corrected 16/64,6,445,0.999625468164794,last six months of 2023,True
+sudden_persistent_step,water_drop,3,9,50,Corrected 24/64,6,445,0.995880149812734,last six months of 2023,True
+sudden_persistent_step,water_drop,3,9,50,Seasonal baseline,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_jump,1,9,50,Corrected 16/48,5,445,0.8112359550561798,last six months of 2023,True
+sudden_persistent_step,water_jump,1,9,50,Corrected 16/64,5,445,0.7119101123595506,last six months of 2023,True
+sudden_persistent_step,water_jump,1,9,50,Corrected 24/64,5,445,0.6853932584269663,last six months of 2023,True
+sudden_persistent_step,water_jump,1,9,50,Seasonal baseline,5,445,0.8391011235955056,last six months of 2023,True
+gradual_growth,water_growth,1,9,50,Corrected 16/48,15,445,0.7529588014981274,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,9,50,Corrected 16/64,15,445,0.7083146067415731,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,9,50,Corrected 24/64,15,445,0.6605243445692883,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,9,50,Seasonal baseline,15,445,0.7033707865168539,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,9,50,Corrected 16/48,17,445,0.8486450760079313,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,9,50,Corrected 16/64,17,445,0.7929940515532056,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,9,50,Corrected 24/64,17,445,0.6522141440846001,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,9,50,Seasonal baseline,17,445,0.878916060806345,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,9,50,Corrected 16/48,17,445,0.9395902181097158,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,9,50,Corrected 16/64,17,445,0.9183079973562458,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,9,50,Corrected 24/64,17,445,0.8064771976206213,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,9,50,Seasonal baseline,17,445,0.9725049570389953,linear ramp over last six months of 2023,True
+point_anomaly,water_jump,2,10,51,Corrected 16/48,5,445,0.9761797752808989,selected single month in 2023,True
+point_anomaly,water_jump,3,10,51,Corrected 16/48,6,445,0.9895131086142321,selected single month in 2023,True
+point_anomaly,water_jump,1,10,51,Corrected 16/48,5,445,0.6206741573033708,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,10,51,Corrected 16/48,6,445,0.6674157303370787,selected single month in 2023,True
+point_anomaly,water_drop,3,10,51,Corrected 16/48,5,445,0.9892134831460675,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,10,51,Corrected 16/48,6,445,0.9857677902621723,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,10,51,Corrected 16/48,6,445,0.8951310861423221,selected single month in 2023,True
+point_anomaly,water_drop,1,10,51,Corrected 16/48,5,445,0.6026966292134832,selected single month in 2023,True
+point_anomaly,water_drop,2,10,51,Corrected 16/48,5,445,0.9186516853932584,selected single month in 2023,True
+point_anomaly,water_jump,2,10,51,Corrected 16/64,5,445,0.9667415730337079,selected single month in 2023,True
+point_anomaly,water_jump,3,10,51,Corrected 16/64,6,445,0.9917602996254682,selected single month in 2023,True
+point_anomaly,water_jump,1,10,51,Corrected 16/64,5,445,0.698876404494382,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,10,51,Corrected 16/64,6,445,0.5655430711610487,selected single month in 2023,True
+point_anomaly,water_drop,3,10,51,Corrected 16/64,5,445,0.9919101123595506,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,10,51,Corrected 16/64,6,445,0.9853932584269663,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,10,51,Corrected 16/64,6,445,0.9138576779026216,selected single month in 2023,True
+point_anomaly,water_drop,1,10,51,Corrected 16/64,5,445,0.5820224719101124,selected single month in 2023,True
+point_anomaly,water_drop,2,10,51,Corrected 16/64,5,445,0.9114606741573034,selected single month in 2023,True
+point_anomaly,water_jump,2,10,51,Corrected 24/64,5,445,0.9712359550561798,selected single month in 2023,True
+point_anomaly,water_jump,3,10,51,Corrected 24/64,6,445,0.9910112359550561,selected single month in 2023,True
+point_anomaly,water_jump,1,10,51,Corrected 24/64,5,445,0.790561797752809,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,10,51,Corrected 24/64,6,445,0.6561797752808989,selected single month in 2023,True
+point_anomaly,water_drop,3,10,51,Corrected 24/64,5,445,0.9865168539325843,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,10,51,Corrected 24/64,6,445,0.9868913857677902,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,10,51,Corrected 24/64,6,445,0.852808988764045,selected single month in 2023,True
+point_anomaly,water_drop,1,10,51,Corrected 24/64,5,445,0.651685393258427,selected single month in 2023,True
+point_anomaly,water_drop,2,10,51,Corrected 24/64,5,445,0.8665168539325843,selected single month in 2023,True
+point_anomaly,water_jump,2,10,51,Seasonal baseline,5,445,0.9334831460674158,selected single month in 2023,True
+point_anomaly,water_jump,3,10,51,Seasonal baseline,6,445,0.9883895131086142,selected single month in 2023,True
+point_anomaly,water_jump,1,10,51,Seasonal baseline,5,445,0.6615730337078652,selected single month in 2023,True
+point_anomaly,vv_vh_shift,1,10,51,Seasonal baseline,6,445,0.6284644194756555,selected single month in 2023,True
+point_anomaly,water_drop,3,10,51,Seasonal baseline,5,445,0.9851685393258427,selected single month in 2023,True
+point_anomaly,vv_vh_shift,3,10,51,Seasonal baseline,6,445,0.9670411985018726,selected single month in 2023,True
+point_anomaly,vv_vh_shift,2,10,51,Seasonal baseline,6,445,0.9041198501872659,selected single month in 2023,True
+point_anomaly,water_drop,1,10,51,Seasonal baseline,5,445,0.6368539325842697,selected single month in 2023,True
+point_anomaly,water_drop,2,10,51,Seasonal baseline,5,445,0.898876404494382,selected single month in 2023,True
+sudden_persistent_step,water_jump,2,10,51,Corrected 16/48,5,445,0.9878651685393258,last six months of 2023,True
+sudden_persistent_step,water_jump,2,10,51,Corrected 16/64,5,445,0.9829213483146068,last six months of 2023,True
+sudden_persistent_step,water_jump,2,10,51,Corrected 24/64,5,445,0.9564044943820225,last six months of 2023,True
+sudden_persistent_step,water_jump,2,10,51,Seasonal baseline,5,445,0.997752808988764,last six months of 2023,True
+sudden_persistent_step,water_jump,3,10,51,Corrected 16/48,6,445,0.999625468164794,last six months of 2023,True
+sudden_persistent_step,water_jump,3,10,51,Corrected 16/64,6,445,0.9977528089887641,last six months of 2023,True
+sudden_persistent_step,water_jump,3,10,51,Corrected 24/64,6,445,0.9906367041198502,last six months of 2023,True
+sudden_persistent_step,water_jump,3,10,51,Seasonal baseline,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_jump,1,10,51,Corrected 16/48,5,445,0.7492134831460675,last six months of 2023,True
+sudden_persistent_step,water_jump,1,10,51,Corrected 16/64,5,445,0.7191011235955056,last six months of 2023,True
+sudden_persistent_step,water_jump,1,10,51,Corrected 24/64,5,445,0.5806741573033708,last six months of 2023,True
+sudden_persistent_step,water_jump,1,10,51,Seasonal baseline,5,445,0.7640449438202247,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,10,51,Corrected 16/48,6,445,0.7554307116104869,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,10,51,Corrected 16/64,6,445,0.7419475655430712,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,10,51,Corrected 24/64,6,445,0.7280898876404495,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,1,10,51,Seasonal baseline,6,445,0.8363295880149813,last six months of 2023,True
+sudden_persistent_step,water_drop,3,10,51,Corrected 16/48,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,water_drop,3,10,51,Corrected 16/64,5,445,0.9995505617977528,last six months of 2023,True
+sudden_persistent_step,water_drop,3,10,51,Corrected 24/64,5,445,0.9982022471910112,last six months of 2023,True
+sudden_persistent_step,water_drop,3,10,51,Seasonal baseline,5,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,10,51,Corrected 16/48,6,445,0.996629213483146,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,10,51,Corrected 16/64,6,445,0.9988764044943821,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,10,51,Corrected 24/64,6,445,0.9985018726591761,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,3,10,51,Seasonal baseline,6,445,1.0,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,10,51,Corrected 16/48,6,445,0.9779026217228464,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,10,51,Corrected 16/64,6,445,0.9846441947565544,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,10,51,Corrected 24/64,6,445,0.9704119850187266,last six months of 2023,True
+sudden_persistent_step,vv_vh_shift,2,10,51,Seasonal baseline,6,445,0.9913857677902622,last six months of 2023,True
+sudden_persistent_step,water_drop,1,10,51,Corrected 16/48,5,445,0.7770786516853933,last six months of 2023,True
+sudden_persistent_step,water_drop,1,10,51,Corrected 16/64,5,445,0.8440449438202247,last six months of 2023,True
+sudden_persistent_step,water_drop,1,10,51,Corrected 24/64,5,445,0.6539325842696629,last six months of 2023,True
+sudden_persistent_step,water_drop,1,10,51,Seasonal baseline,5,445,0.8782022471910113,last six months of 2023,True
+sudden_persistent_step,water_drop,2,10,51,Corrected 16/48,5,445,0.9703370786516854,last six months of 2023,True
+sudden_persistent_step,water_drop,2,10,51,Corrected 16/64,5,445,0.9802247191011236,last six months of 2023,True
+sudden_persistent_step,water_drop,2,10,51,Corrected 24/64,5,445,0.9384269662921348,last six months of 2023,True
+sudden_persistent_step,water_drop,2,10,51,Seasonal baseline,5,445,0.9950561797752809,last six months of 2023,True
+gradual_growth,water_growth,1,10,51,Corrected 16/48,16,445,0.6022471910112359,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,10,51,Corrected 16/64,16,445,0.5463483146067416,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,10,51,Corrected 24/64,16,445,0.46601123595505617,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,1,10,51,Seasonal baseline,16,445,0.6154494382022472,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,10,51,Corrected 16/48,16,445,0.9171348314606742,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,10,51,Corrected 16/64,16,445,0.8893258426966292,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,10,51,Corrected 24/64,16,445,0.7601123595505618,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,2,10,51,Seasonal baseline,16,445,0.9297752808988763,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,10,51,Corrected 16/48,17,445,0.9653668208856576,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,10,51,Corrected 16/64,17,445,0.9479180436219432,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,10,51,Corrected 24/64,17,445,0.8613350958360873,linear ramp over last six months of 2023,True
+gradual_growth,water_growth,3,10,51,Seasonal baseline,17,445,0.980039656311963,linear ramp over last six months of 2023,True

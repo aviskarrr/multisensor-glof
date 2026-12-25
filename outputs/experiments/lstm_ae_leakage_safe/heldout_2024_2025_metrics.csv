@@ -1,0 +1,65 @@
+model,year,feature,mse,valid_target_elements,scope,used_for_model_selection
+"Seasonal naive (satellite, 4 features)",2024,S2_NDWI_mean,0.8293888444402611,5478,feature,False
+"Seasonal naive (satellite, 4 features)",2024,S2_water_area_km2,0.8659303406809055,5478,feature,False
+"Seasonal naive (satellite, 4 features)",2024,VV_mean,0.6259892060849992,5928,feature,False
+"Seasonal naive (satellite, 4 features)",2024,VH_mean,0.3218593005387567,5928,feature,False
+"Seasonal naive (satellite, 4 features)",2024,ALL_4_SATELLITE_FEATURES,0.6534194350242615,22812,four-feature aggregate,False
+latent16_hidden48,2024,ALL_7_FEATURES,0.3205243098534954,40596,seven-feature aggregate,False
+latent16_hidden48,2024,ALL_4_SATELLITE_FEATURES,0.4762617349624634,22812,four-feature aggregate,False
+latent16_hidden48,2024,S2_NDWI_mean,0.5058341052419907,5478,feature,False
+latent16_hidden48,2024,S2_water_area_km2,0.6716443633197563,5478,feature,False
+latent16_hidden48,2024,VV_mean,0.45096521210252194,5928,feature,False
+latent16_hidden48,2024,VH_mean,0.29367808806590545,5928,feature,False
+latent16_hidden48,2024,GPM_Precipitation_mm,0.17145143990252826,5928,feature,False
+latent16_hidden48,2024,ERA5_temp_C,0.06149698687307587,5928,feature,False
+latent16_hidden48,2024,LST_mean_C,0.1293182476007665,5928,feature,False
+latent16_hidden64,2024,ALL_7_FEATURES,0.3024726978181348,40596,seven-feature aggregate,False
+latent16_hidden64,2024,ALL_4_SATELLITE_FEATURES,0.45053213834762573,22812,four-feature aggregate,False
+latent16_hidden64,2024,S2_NDWI_mean,0.5018278903968145,5478,feature,False
+latent16_hidden64,2024,S2_water_area_km2,0.6530655202486081,5478,feature,False
+latent16_hidden64,2024,VV_mean,0.4079558955513031,5928,feature,False
+latent16_hidden64,2024,VH_mean,0.2585470016829559,5928,feature,False
+latent16_hidden64,2024,GPM_Precipitation_mm,0.15185865023840778,5928,feature,False
+latent16_hidden64,2024,ERA5_temp_C,0.06355147677072791,5928,feature,False
+latent16_hidden64,2024,LST_mean_C,0.12224901124694247,5928,feature,False
+latent24_hidden64,2024,ALL_7_FEATURES,0.2799349506801779,40596,seven-feature aggregate,False
+latent24_hidden64,2024,ALL_4_SATELLITE_FEATURES,0.4217678904533386,22812,four-feature aggregate,False
+latent24_hidden64,2024,S2_NDWI_mean,0.44432925237883353,5478,feature,False
+latent24_hidden64,2024,S2_water_area_km2,0.6078233388097846,5478,feature,False
+latent24_hidden64,2024,VV_mean,0.41476337468897606,5928,feature,False
+latent24_hidden64,2024,VH_mean,0.23599236986415106,5928,feature,False
+latent24_hidden64,2024,GPM_Precipitation_mm,0.13766487729050692,5928,feature,False
+latent24_hidden64,2024,ERA5_temp_C,0.05209920473909571,5928,feature,False
+latent24_hidden64,2024,LST_mean_C,0.10424280617079433,5928,feature,False
+"Seasonal naive (satellite, 4 features)",2025,S2_NDWI_mean,1.6013519878059919,5474,feature,False
+"Seasonal naive (satellite, 4 features)",2025,S2_water_area_km2,1.1869237674689441,5474,feature,False
+"Seasonal naive (satellite, 4 features)",2025,VV_mean,0.8545096496499662,5928,feature,False
+"Seasonal naive (satellite, 4 features)",2025,VH_mean,0.43722847180488783,5928,feature,False
+"Seasonal naive (satellite, 4 features)",2025,ALL_4_SATELLITE_FEATURES,1.0051077604293823,22804,four-feature aggregate,False
+latent16_hidden48,2025,ALL_7_FEATURES,0.48619184703606977,40588,seven-feature aggregate,False
+latent16_hidden48,2025,ALL_4_SATELLITE_FEATURES,0.7323644161224365,22804,four-feature aggregate,False
+latent16_hidden48,2025,S2_NDWI_mean,1.103539352221867,5474,feature,False
+latent16_hidden48,2025,S2_water_area_km2,0.87126108935422,5474,feature,False
+latent16_hidden48,2025,VV_mean,0.6374657511228492,5928,feature,False
+latent16_hidden48,2025,VH_mean,0.35625199332089236,5928,feature,False
+latent16_hidden48,2025,GPM_Precipitation_mm,0.21473582650003162,5928,feature,False
+latent16_hidden48,2025,ERA5_temp_C,0.08755213110713984,5928,feature,False
+latent16_hidden48,2025,LST_mean_C,0.20930390351536143,5928,feature,False
+latent16_hidden64,2025,ALL_7_FEATURES,0.4656421213628412,40588,seven-feature aggregate,False
+latent16_hidden64,2025,ALL_4_SATELLITE_FEATURES,0.7145351767539978,22804,four-feature aggregate,False
+latent16_hidden64,2025,S2_NDWI_mean,1.0735195997556632,5474,feature,False
+latent16_hidden64,2025,S2_water_area_km2,0.8481161656238583,5474,feature,False
+latent16_hidden64,2025,VV_mean,0.6267217515129471,5928,feature,False
+latent16_hidden64,2025,VH_mean,0.34750666856443996,5928,feature,False
+latent16_hidden64,2025,GPM_Precipitation_mm,0.1650496056848853,5928,feature,False
+latent16_hidden64,2025,ERA5_temp_C,0.08573673675578293,5928,feature,False
+latent16_hidden64,2025,LST_mean_C,0.1886914828528277,5928,feature,False
+latent24_hidden64,2025,ALL_7_FEATURES,0.4400818225984281,40588,seven-feature aggregate,False
+latent24_hidden64,2025,ALL_4_SATELLITE_FEATURES,0.6690426468849182,22804,four-feature aggregate,False
+latent24_hidden64,2025,S2_NDWI_mean,0.9598988542427841,5474,feature,False
+latent24_hidden64,2025,S2_water_area_km2,0.8650810400586865,5474,feature,False
+latent24_hidden64,2025,VV_mean,0.5809948878732287,5928,feature,False
+latent24_hidden64,2025,VH_mean,0.30748296781429235,5928,feature,False
+latent24_hidden64,2025,GPM_Precipitation_mm,0.18255075719835948,5928,feature,False
+latent24_hidden64,2025,ERA5_temp_C,0.07387118526155007,5928,feature,False
+latent24_hidden64,2025,LST_mean_C,0.1830504259117219,5928,feature,False
