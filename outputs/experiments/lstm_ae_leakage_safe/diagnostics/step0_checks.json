@@ -1,0 +1,56 @@
+{
+  "reproduced_reference_table": true,
+  "checkpoint": "outputs\\experiments\\lstm_ae_leakage_safe\\checkpoints\\latent16_hidden48.pt",
+  "checkpoint_configuration": {
+    "latent_size": 16,
+    "hidden_size": 48,
+    "dropout": 0.2,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "best_epoch": 31
+  },
+  "checkpoint_best_validation_epoch": 31,
+  "train_split_years": [
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "validation_year": 2023,
+  "input_features": 9,
+  "reconstruction_targets": 7,
+  "score_features": [
+    "S2_NDWI_mean",
+    "S2_water_area_km2",
+    "VV_mean",
+    "VH_mean"
+  ],
+  "dropout_disabled_at_inference": true,
+  "input_standardized_values": "existing model_ready.csv; scalers.csv fitted only on 2019-2022",
+  "satellite_missing_inputs_zeroed_in_memory": true,
+  "satellite_target_masks_preserved": true,
+  "s1_missing_months_in_train_windows": 0,
+  "s2_missing_months_in_train_windows": 16641,
+  "s1_missing_months_in_validation_windows": 4,
+  "s2_missing_months_in_validation_windows": 180,
+  "seasonal_2023_reference_years": [
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "seasonal_reference_fallbacks": {
+    "S2_NDWI_mean": 3,
+    "S2_water_area_km2": 3,
+    "VV_mean": 0,
+    "VH_mean": 0
+  },
+  "feature_standard_deviations_for_injections": {
+    "S2_NDWI_mean": 0.9982786801577146,
+    "S2_water_area_km2": 0.9670506440341964,
+    "VV_mean": 0.9972933329072586,
+    "VH_mean": 0.9992403803571595
+  },
+  "clean_validation_lstm_satellite_mse": 0.4291788935661316,
+  "rows_2024_2025_used_for_selection": false
+}

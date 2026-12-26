@@ -1,0 +1,9 @@
+scope,anomaly_type,severity_sd,contrast,paired_auc_difference,bootstrap_ci_2_5,bootstrap_ci_97_5,bootstrap_replicates,resampling_unit
+point_anomaly,all types/severities,all,LSTM - seasonal,0.003995838535164387,-0.009537862539570592,0.017057603110461433,1000,lake ID; same lake resample shared across synthetic seeds
+sudden_persistent_step,all types/severities,all,LSTM - seasonal,-0.022014148980441118,-0.028910182483620064,-0.015558963016925666,1000,lake ID; same lake resample shared across synthetic seeds
+gradual_growth,all types/severities,all,LSTM - seasonal,-0.03733505299747864,-0.050680490397295885,-0.02463775613195738,1000,lake ID; same lake resample shared across synthetic seeds
+composite,weighted scenario composite,all,LSTM - seasonal,-0.023172104110058503,-0.031512111329980864,-0.015153918518760294,1000,lake ID; same lake resample shared across synthetic seeds
+point_anomaly,all types/severities,all,Oracle - LSTM,0.02414481897627964,0.019566139527300318,0.02908814096180356,1000,lake ID; same lake resample shared across synthetic seeds
+sudden_persistent_step,all types/severities,all,Oracle - LSTM,0.03558385351643778,0.029618353638363813,0.041751790974400044,1000,lake ID; same lake resample shared across synthetic seeds
+gradual_growth,all types/severities,all,Oracle - LSTM,0.08768934665002082,0.07849396440724248,0.09671308071967857,1000,lake ID; same lake resample shared across synthetic seeds
+composite,weighted scenario composite,all,Oracle - LSTM,0.05877684144818976,0.05348466904443509,0.06438723660412778,1000,lake ID; same lake resample shared across synthetic seeds

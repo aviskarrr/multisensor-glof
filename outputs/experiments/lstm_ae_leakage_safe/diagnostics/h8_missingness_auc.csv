@@ -1,0 +1,631 @@
+scenario,anomaly_type,severity_sd,replicate,method,missingness_bin,observed_months_mean,lake_count,positive_lakes,roc_auc
+gradual_growth,water_growth,1,1,LSTM 16/48,9-12 observed months,12.0,462,17,0.5822868473231989
+gradual_growth,water_growth,1,1,LSTM oracle clean-input,9-12 observed months,12.0,462,17,0.6528750826173165
+gradual_growth,water_growth,1,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,462,17,0.6178453403833444
+gradual_growth,water_growth,1,2,LSTM 16/48,9-12 observed months,12.0,462,17,0.5881031064111037
+gradual_growth,water_growth,1,2,LSTM oracle clean-input,9-12 observed months,12.0,462,17,0.6942498347653668
+gradual_growth,water_growth,1,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,462,17,0.6152015862524784
+gradual_growth,water_growth,1,3,LSTM 16/48,9-12 observed months,12.0,462,17,0.5595505617977528
+gradual_growth,water_growth,1,3,LSTM oracle clean-input,9-12 observed months,12.0,462,17,0.6691341705221414
+gradual_growth,water_growth,1,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,462,17,0.572769332452082
+gradual_growth,water_growth,1,4,LSTM 16/48,9-12 observed months,12.0,460,15,0.5712359550561797
+gradual_growth,water_growth,1,4,LSTM oracle clean-input,9-12 observed months,12.0,460,15,0.6798501872659176
+gradual_growth,water_growth,1,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,460,15,0.5379775280898877
+gradual_growth,water_growth,1,5,LSTM 16/48,9-12 observed months,12.0,463,18,0.6280898876404495
+gradual_growth,water_growth,1,5,LSTM oracle clean-input,9-12 observed months,12.0,463,18,0.7111111111111111
+gradual_growth,water_growth,1,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,463,18,0.678401997503121
+gradual_growth,water_growth,1,6,LSTM 16/48,9-12 observed months,12.0,462,17,0.48129543952412424
+gradual_growth,water_growth,1,6,LSTM oracle clean-input,9-12 observed months,12.0,462,17,0.6162590879048249
+gradual_growth,water_growth,1,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,462,17,0.5614011896893589
+gradual_growth,water_growth,1,7,LSTM 16/48,9-12 observed months,12.0,462,17,0.6014540647719762
+gradual_growth,water_growth,1,7,LSTM oracle clean-input,9-12 observed months,12.0,462,17,0.6859220092531395
+gradual_growth,water_growth,1,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,462,17,0.651685393258427
+gradual_growth,water_growth,1,8,LSTM 16/48,9-12 observed months,12.0,462,17,0.741044282881692
+gradual_growth,water_growth,1,8,LSTM oracle clean-input,9-12 observed months,12.0,462,17,0.8154659616655651
+gradual_growth,water_growth,1,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,462,17,0.7321877065432915
+gradual_growth,water_growth,1,9,LSTM 16/48,9-12 observed months,12.0,460,15,0.7529588014981274
+gradual_growth,water_growth,1,9,LSTM oracle clean-input,9-12 observed months,12.0,460,15,0.8137827715355804
+gradual_growth,water_growth,1,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,460,15,0.7033707865168539
+gradual_growth,water_growth,1,10,LSTM 16/48,9-12 observed months,12.0,461,16,0.6022471910112359
+gradual_growth,water_growth,1,10,LSTM oracle clean-input,9-12 observed months,12.0,461,16,0.7193820224719101
+gradual_growth,water_growth,1,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,461,16,0.6154494382022472
+gradual_growth,water_growth,2,1,LSTM 16/48,9-12 observed months,12.0,461,16,0.7623595505617977
+gradual_growth,water_growth,2,1,LSTM oracle clean-input,9-12 observed months,12.0,461,16,0.927808988764045
+gradual_growth,water_growth,2,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,461,16,0.8787921348314608
+gradual_growth,water_growth,2,2,LSTM 16/48,9-12 observed months,12.0,462,17,0.840846001321877
+gradual_growth,water_growth,2,2,LSTM oracle clean-input,9-12 observed months,12.0,462,17,0.9414408460013219
+gradual_growth,water_growth,2,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,462,17,0.8935888962326504
+gradual_growth,water_growth,2,3,LSTM 16/48,9-12 observed months,12.0,461,16,0.7757022471910113
+gradual_growth,water_growth,2,3,LSTM oracle clean-input,9-12 observed months,12.0,461,16,0.9337078651685393
+gradual_growth,water_growth,2,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,461,16,0.8556179775280899
+gradual_growth,water_growth,2,4,LSTM 16/48,9-12 observed months,12.0,462,17,0.772372769332452
+gradual_growth,water_growth,2,4,LSTM oracle clean-input,9-12 observed months,12.0,462,17,0.9205551883674818
+gradual_growth,water_growth,2,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,462,17,0.8507600793126239
+gradual_growth,water_growth,2,5,LSTM 16/48,9-12 observed months,12.0,461,16,0.8008426966292135
+gradual_growth,water_growth,2,5,LSTM oracle clean-input,9-12 observed months,12.0,461,16,0.9306179775280898
+gradual_growth,water_growth,2,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,461,16,0.8553370786516853
+gradual_growth,water_growth,2,6,LSTM 16/48,9-12 observed months,12.0,461,16,0.6745786516853933
+gradual_growth,water_growth,2,6,LSTM oracle clean-input,9-12 observed months,12.0,461,16,0.8893258426966292
+gradual_growth,water_growth,2,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,461,16,0.8235955056179776
+gradual_growth,water_growth,2,7,LSTM 16/48,9-12 observed months,12.0,460,15,0.8368539325842697
+gradual_growth,water_growth,2,7,LSTM oracle clean-input,9-12 observed months,12.0,460,15,0.9360299625468165
+gradual_growth,water_growth,2,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,460,15,0.8895880149812734
+gradual_growth,water_growth,2,8,LSTM 16/48,9-12 observed months,12.0,460,15,0.8507865168539326
+gradual_growth,water_growth,2,8,LSTM oracle clean-input,9-12 observed months,12.0,460,15,0.9387265917602996
+gradual_growth,water_growth,2,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,460,15,0.8816479400749063
+gradual_growth,water_growth,2,9,LSTM 16/48,9-12 observed months,12.0,462,17,0.8486450760079313
+gradual_growth,water_growth,2,9,LSTM oracle clean-input,9-12 observed months,12.0,462,17,0.9411764705882353
+gradual_growth,water_growth,2,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,462,17,0.878916060806345
+gradual_growth,water_growth,2,10,LSTM 16/48,9-12 observed months,12.0,461,16,0.9171348314606742
+gradual_growth,water_growth,2,10,LSTM oracle clean-input,9-12 observed months,12.0,461,16,0.9664325842696629
+gradual_growth,water_growth,2,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,461,16,0.9297752808988763
+gradual_growth,water_growth,3,1,LSTM 16/48,9-12 observed months,12.0,461,16,0.952808988764045
+gradual_growth,water_growth,3,1,LSTM oracle clean-input,9-12 observed months,12.0,461,16,0.9929775280898876
+gradual_growth,water_growth,3,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,461,16,0.9752808988764045
+gradual_growth,water_growth,3,2,LSTM 16/48,9-12 observed months,12.0,460,15,0.955505617977528
+gradual_growth,water_growth,3,2,LSTM oracle clean-input,9-12 observed months,12.0,460,15,0.9935580524344569
+gradual_growth,water_growth,3,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,460,15,0.9788764044943821
+gradual_growth,water_growth,3,3,LSTM 16/48,9-12 observed months,12.0,461,16,0.9542134831460674
+gradual_growth,water_growth,3,3,LSTM oracle clean-input,9-12 observed months,12.0,461,16,0.9921348314606742
+gradual_growth,water_growth,3,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,461,16,0.9793539325842696
+gradual_growth,water_growth,3,4,LSTM 16/48,9-12 observed months,12.0,462,17,0.9450099140779907
+gradual_growth,water_growth,3,4,LSTM oracle clean-input,9-12 observed months,12.0,462,17,0.9899537343027098
+gradual_growth,water_growth,3,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,462,17,0.9744877726371447
+gradual_growth,water_growth,3,5,LSTM 16/48,9-12 observed months,12.0,460,15,0.9438202247191012
+gradual_growth,water_growth,3,5,LSTM oracle clean-input,9-12 observed months,12.0,460,15,0.9836704119850187
+gradual_growth,water_growth,3,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,460,15,0.969438202247191
+gradual_growth,water_growth,3,6,LSTM 16/48,9-12 observed months,12.0,461,16,0.9185393258426967
+gradual_growth,water_growth,3,6,LSTM oracle clean-input,9-12 observed months,12.0,461,16,0.9799157303370787
+gradual_growth,water_growth,3,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,461,16,0.9650280898876404
+gradual_growth,water_growth,3,7,LSTM 16/48,9-12 observed months,12.0,462,17,0.9567746199603436
+gradual_growth,water_growth,3,7,LSTM oracle clean-input,9-12 observed months,12.0,462,17,0.9914077990746861
+gradual_growth,water_growth,3,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,462,17,0.9760740251156642
+gradual_growth,water_growth,3,8,LSTM 16/48,9-12 observed months,12.0,462,17,0.9275611368142762
+gradual_growth,water_growth,3,8,LSTM oracle clean-input,9-12 observed months,12.0,462,17,0.9892927957699934
+gradual_growth,water_growth,3,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,462,17,0.9726371447455388
+gradual_growth,water_growth,3,9,LSTM 16/48,9-12 observed months,12.0,462,17,0.9395902181097158
+gradual_growth,water_growth,3,9,LSTM oracle clean-input,9-12 observed months,12.0,462,17,0.9891606080634502
+gradual_growth,water_growth,3,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,462,17,0.9725049570389953
+gradual_growth,water_growth,3,10,LSTM 16/48,9-12 observed months,12.0,462,17,0.9653668208856576
+gradual_growth,water_growth,3,10,LSTM oracle clean-input,9-12 observed months,12.0,462,17,0.9923331130204891
+gradual_growth,water_growth,3,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,462,17,0.980039656311963
+point_anomaly,vv_vh_shift,1,1,LSTM 16/48,9-12 observed months,12.0,450,5,0.8737078651685394
+point_anomaly,vv_vh_shift,1,1,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9182022471910113
+point_anomaly,vv_vh_shift,1,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.752808988764045
+point_anomaly,vv_vh_shift,1,2,LSTM 16/48,9-12 observed months,12.0,450,5,0.7851685393258427
+point_anomaly,vv_vh_shift,1,2,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.7555056179775281
+point_anomaly,vv_vh_shift,1,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.6377528089887641
+point_anomaly,vv_vh_shift,1,3,LSTM 16/48,9-12 observed months,12.0,451,6,0.6827715355805244
+point_anomaly,vv_vh_shift,1,3,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.7265917602996255
+point_anomaly,vv_vh_shift,1,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.7584269662921349
+point_anomaly,vv_vh_shift,1,4,LSTM 16/48,9-12 observed months,12.0,450,5,0.7141573033707865
+point_anomaly,vv_vh_shift,1,4,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.7707865168539325
+point_anomaly,vv_vh_shift,1,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.7208988764044943
+point_anomaly,vv_vh_shift,1,5,LSTM 16/48,9-12 observed months,12.0,451,6,0.7003745318352059
+point_anomaly,vv_vh_shift,1,5,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.7138576779026218
+point_anomaly,vv_vh_shift,1,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.6355805243445694
+point_anomaly,vv_vh_shift,1,6,LSTM 16/48,9-12 observed months,12.0,451,6,0.7913857677902623
+point_anomaly,vv_vh_shift,1,6,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.8228464419475656
+point_anomaly,vv_vh_shift,1,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.7355805243445692
+point_anomaly,vv_vh_shift,1,7,LSTM 16/48,9-12 observed months,12.0,450,5,0.6791011235955056
+point_anomaly,vv_vh_shift,1,7,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.6912359550561797
+point_anomaly,vv_vh_shift,1,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.6215730337078652
+point_anomaly,vv_vh_shift,1,8,LSTM 16/48,9-12 observed months,12.0,451,6,0.6419475655430711
+point_anomaly,vv_vh_shift,1,8,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.6704119850187266
+point_anomaly,vv_vh_shift,1,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.7745318352059924
+point_anomaly,vv_vh_shift,1,9,LSTM 16/48,9-12 observed months,12.0,450,5,0.8862921348314606
+point_anomaly,vv_vh_shift,1,9,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.868314606741573
+point_anomaly,vv_vh_shift,1,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.8400000000000001
+point_anomaly,vv_vh_shift,1,10,LSTM 16/48,9-12 observed months,12.0,451,6,0.6674157303370787
+point_anomaly,vv_vh_shift,1,10,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.699625468164794
+point_anomaly,vv_vh_shift,1,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.6284644194756555
+point_anomaly,vv_vh_shift,2,1,LSTM 16/48,9-12 observed months,12.0,451,6,0.8880149812734082
+point_anomaly,vv_vh_shift,2,1,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9632958801498127
+point_anomaly,vv_vh_shift,2,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9659176029962546
+point_anomaly,vv_vh_shift,2,2,LSTM 16/48,9-12 observed months,12.0,451,6,0.950936329588015
+point_anomaly,vv_vh_shift,2,2,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9681647940074907
+point_anomaly,vv_vh_shift,2,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9400749063670412
+point_anomaly,vv_vh_shift,2,3,LSTM 16/48,9-12 observed months,12.0,450,5,0.9608988764044945
+point_anomaly,vv_vh_shift,2,3,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.978876404494382
+point_anomaly,vv_vh_shift,2,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9348314606741572
+point_anomaly,vv_vh_shift,2,4,LSTM 16/48,9-12 observed months,12.0,451,6,0.9509363295880149
+point_anomaly,vv_vh_shift,2,4,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9685393258426966
+point_anomaly,vv_vh_shift,2,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9584269662921349
+point_anomaly,vv_vh_shift,2,5,LSTM 16/48,9-12 observed months,12.0,450,5,0.9685393258426966
+point_anomaly,vv_vh_shift,2,5,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9752808988764046
+point_anomaly,vv_vh_shift,2,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.952808988764045
+point_anomaly,vv_vh_shift,2,6,LSTM 16/48,9-12 observed months,12.0,450,5,0.9752808988764045
+point_anomaly,vv_vh_shift,2,6,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.983370786516854
+point_anomaly,vv_vh_shift,2,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9743820224719101
+point_anomaly,vv_vh_shift,2,7,LSTM 16/48,9-12 observed months,12.0,450,5,0.7568539325842697
+point_anomaly,vv_vh_shift,2,7,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.8202247191011236
+point_anomaly,vv_vh_shift,2,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.8835955056179775
+point_anomaly,vv_vh_shift,2,8,LSTM 16/48,9-12 observed months,12.0,450,5,0.9761797752808989
+point_anomaly,vv_vh_shift,2,8,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9851685393258427
+point_anomaly,vv_vh_shift,2,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9766292134831461
+point_anomaly,vv_vh_shift,2,9,LSTM 16/48,9-12 observed months,12.0,451,6,0.952808988764045
+point_anomaly,vv_vh_shift,2,9,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9659176029962547
+point_anomaly,vv_vh_shift,2,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9273408239700376
+point_anomaly,vv_vh_shift,2,10,LSTM 16/48,9-12 observed months,12.0,451,6,0.8951310861423221
+point_anomaly,vv_vh_shift,2,10,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9662921348314607
+point_anomaly,vv_vh_shift,2,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9041198501872659
+point_anomaly,vv_vh_shift,3,1,LSTM 16/48,9-12 observed months,12.0,450,5,0.9901123595505619
+point_anomaly,vv_vh_shift,3,1,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9955056179775281
+point_anomaly,vv_vh_shift,3,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9928089887640449
+point_anomaly,vv_vh_shift,3,2,LSTM 16/48,9-12 observed months,12.0,450,5,0.9910112359550562
+point_anomaly,vv_vh_shift,3,2,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9977528089887641
+point_anomaly,vv_vh_shift,3,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9923595505617977
+point_anomaly,vv_vh_shift,3,3,LSTM 16/48,9-12 observed months,12.0,450,5,0.992808988764045
+point_anomaly,vv_vh_shift,3,3,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9964044943820225
+point_anomaly,vv_vh_shift,3,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9932584269662921
+point_anomaly,vv_vh_shift,3,4,LSTM 16/48,9-12 observed months,12.0,451,6,0.9898876404494381
+point_anomaly,vv_vh_shift,3,4,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.997003745318352
+point_anomaly,vv_vh_shift,3,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9872659176029962
+point_anomaly,vv_vh_shift,3,5,LSTM 16/48,9-12 observed months,12.0,450,5,0.988314606741573
+point_anomaly,vv_vh_shift,3,5,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9946067415730336
+point_anomaly,vv_vh_shift,3,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9838202247191011
+point_anomaly,vv_vh_shift,3,6,LSTM 16/48,9-12 observed months,12.0,450,5,0.9950561797752808
+point_anomaly,vv_vh_shift,3,6,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9982022471910112
+point_anomaly,vv_vh_shift,3,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9964044943820225
+point_anomaly,vv_vh_shift,3,7,LSTM 16/48,9-12 observed months,12.0,450,5,0.9784269662921349
+point_anomaly,vv_vh_shift,3,7,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.988314606741573
+point_anomaly,vv_vh_shift,3,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9712359550561798
+point_anomaly,vv_vh_shift,3,8,LSTM 16/48,9-12 observed months,12.0,450,5,0.9896629213483146
+point_anomaly,vv_vh_shift,3,8,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.995505617977528
+point_anomaly,vv_vh_shift,3,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9910112359550561
+point_anomaly,vv_vh_shift,3,9,LSTM 16/48,9-12 observed months,12.0,451,6,0.9812734082397003
+point_anomaly,vv_vh_shift,3,9,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.993632958801498
+point_anomaly,vv_vh_shift,3,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9760299625468165
+point_anomaly,vv_vh_shift,3,10,LSTM 16/48,9-12 observed months,12.0,451,6,0.9857677902621723
+point_anomaly,vv_vh_shift,3,10,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9921348314606742
+point_anomaly,vv_vh_shift,3,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9670411985018726
+point_anomaly,water_drop,1,1,LSTM 16/48,9-12 observed months,12.0,451,6,0.8973782771535581
+point_anomaly,water_drop,1,1,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9280898876404494
+point_anomaly,water_drop,1,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.8202247191011236
+point_anomaly,water_drop,1,2,LSTM 16/48,9-12 observed months,12.0,451,6,0.8913857677902621
+point_anomaly,water_drop,1,2,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9205992509363295
+point_anomaly,water_drop,1,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.8737827715355806
+point_anomaly,water_drop,1,3,LSTM 16/48,9-12 observed months,12.0,450,5,0.8224719101123596
+point_anomaly,water_drop,1,3,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.858876404494382
+point_anomaly,water_drop,1,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.830561797752809
+point_anomaly,water_drop,1,4,LSTM 16/48,9-12 observed months,12.0,450,5,0.7761797752808989
+point_anomaly,water_drop,1,4,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.8251685393258428
+point_anomaly,water_drop,1,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.7411235955056179
+point_anomaly,water_drop,1,5,LSTM 16/48,9-12 observed months,12.0,451,6,0.7913857677902622
+point_anomaly,water_drop,1,5,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.8176029962546816
+point_anomaly,water_drop,1,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.7187265917602996
+point_anomaly,water_drop,1,6,LSTM 16/48,9-12 observed months,12.0,450,5,0.8098876404494382
+point_anomaly,water_drop,1,6,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.8642696629213483
+point_anomaly,water_drop,1,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.7928089887640449
+point_anomaly,water_drop,1,7,LSTM 16/48,9-12 observed months,12.0,451,6,0.7636704119850187
+point_anomaly,water_drop,1,7,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.8056179775280898
+point_anomaly,water_drop,1,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.8044943820224719
+point_anomaly,water_drop,1,8,LSTM 16/48,9-12 observed months,12.0,450,5,0.7734831460674159
+point_anomaly,water_drop,1,8,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.8170786516853933
+point_anomaly,water_drop,1,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.6970786516853932
+point_anomaly,water_drop,1,9,LSTM 16/48,9-12 observed months,12.0,450,5,0.7573033707865169
+point_anomaly,water_drop,1,9,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.809438202247191
+point_anomaly,water_drop,1,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.8337078651685392
+point_anomaly,water_drop,1,10,LSTM 16/48,9-12 observed months,12.0,450,5,0.6026966292134832
+point_anomaly,water_drop,1,10,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.6817977528089887
+point_anomaly,water_drop,1,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.6368539325842697
+point_anomaly,water_drop,2,1,LSTM 16/48,9-12 observed months,12.0,450,5,0.9860674157303371
+point_anomaly,water_drop,2,1,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9892134831460674
+point_anomaly,water_drop,2,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9856179775280899
+point_anomaly,water_drop,2,2,LSTM 16/48,9-12 observed months,12.0,451,6,0.8704119850187266
+point_anomaly,water_drop,2,2,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9318352059925094
+point_anomaly,water_drop,2,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9213483146067416
+point_anomaly,water_drop,2,3,LSTM 16/48,9-12 observed months,12.0,451,6,0.9730337078651685
+point_anomaly,water_drop,2,3,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9861423220973783
+point_anomaly,water_drop,2,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9707865168539326
+point_anomaly,water_drop,2,4,LSTM 16/48,9-12 observed months,12.0,451,6,0.9617977528089888
+point_anomaly,water_drop,2,4,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9846441947565543
+point_anomaly,water_drop,2,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9606741573033707
+point_anomaly,water_drop,2,5,LSTM 16/48,9-12 observed months,12.0,450,5,0.9829213483146068
+point_anomaly,water_drop,2,5,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9883146067415731
+point_anomaly,water_drop,2,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9815730337078651
+point_anomaly,water_drop,2,6,LSTM 16/48,9-12 observed months,12.0,451,6,0.9666666666666667
+point_anomaly,water_drop,2,6,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9797752808988764
+point_anomaly,water_drop,2,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9531835205992509
+point_anomaly,water_drop,2,7,LSTM 16/48,9-12 observed months,12.0,450,5,0.9240449438202247
+point_anomaly,water_drop,2,7,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.952808988764045
+point_anomaly,water_drop,2,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9568539325842697
+point_anomaly,water_drop,2,8,LSTM 16/48,9-12 observed months,12.0,450,5,0.9658426966292135
+point_anomaly,water_drop,2,8,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9779775280898876
+point_anomaly,water_drop,2,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9721348314606741
+point_anomaly,water_drop,2,9,LSTM 16/48,9-12 observed months,12.0,451,6,0.8947565543071161
+point_anomaly,water_drop,2,9,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9471910112359552
+point_anomaly,water_drop,2,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.8415730337078652
+point_anomaly,water_drop,2,10,LSTM 16/48,9-12 observed months,12.0,450,5,0.9186516853932584
+point_anomaly,water_drop,2,10,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.950561797752809
+point_anomaly,water_drop,2,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.898876404494382
+point_anomaly,water_drop,3,1,LSTM 16/48,9-12 observed months,12.0,451,6,0.9940074906367041
+point_anomaly,water_drop,3,1,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9955056179775281
+point_anomaly,water_drop,3,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9943820224719102
+point_anomaly,water_drop,3,2,LSTM 16/48,9-12 observed months,12.0,450,5,0.9869662921348314
+point_anomaly,water_drop,3,2,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9941573033707866
+point_anomaly,water_drop,3,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9910112359550561
+point_anomaly,water_drop,3,3,LSTM 16/48,9-12 observed months,12.0,450,5,0.9851685393258427
+point_anomaly,water_drop,3,3,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9919101123595506
+point_anomaly,water_drop,3,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9685393258426966
+point_anomaly,water_drop,3,4,LSTM 16/48,9-12 observed months,12.0,451,6,0.9764044943820225
+point_anomaly,water_drop,3,4,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9883895131086142
+point_anomaly,water_drop,3,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9752808988764045
+point_anomaly,water_drop,3,5,LSTM 16/48,9-12 observed months,12.0,450,5,0.9928089887640449
+point_anomaly,water_drop,3,5,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9941573033707866
+point_anomaly,water_drop,3,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9910112359550561
+point_anomaly,water_drop,3,6,LSTM 16/48,9-12 observed months,12.0,451,6,0.9962546816479401
+point_anomaly,water_drop,3,6,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9977528089887641
+point_anomaly,water_drop,3,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9977528089887641
+point_anomaly,water_drop,3,7,LSTM 16/48,9-12 observed months,12.0,451,6,0.9816479400749064
+point_anomaly,water_drop,3,7,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9902621722846442
+point_anomaly,water_drop,3,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9872659176029963
+point_anomaly,water_drop,3,8,LSTM 16/48,9-12 observed months,12.0,451,6,0.9872659176029963
+point_anomaly,water_drop,3,8,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9940074906367041
+point_anomaly,water_drop,3,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9898876404494382
+point_anomaly,water_drop,3,9,LSTM 16/48,9-12 observed months,12.0,451,6,0.9838951310861423
+point_anomaly,water_drop,3,9,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.995131086142322
+point_anomaly,water_drop,3,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9734082397003745
+point_anomaly,water_drop,3,10,LSTM 16/48,9-12 observed months,12.0,450,5,0.9892134831460675
+point_anomaly,water_drop,3,10,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9923595505617977
+point_anomaly,water_drop,3,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9851685393258427
+point_anomaly,water_jump,1,1,LSTM 16/48,9-12 observed months,12.0,451,6,0.6917602996254681
+point_anomaly,water_jump,1,1,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.7198501872659177
+point_anomaly,water_jump,1,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.6689138576779026
+point_anomaly,water_jump,1,2,LSTM 16/48,9-12 observed months,12.0,451,6,0.5655430711610487
+point_anomaly,water_jump,1,2,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.6385767790262172
+point_anomaly,water_jump,1,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.6865168539325842
+point_anomaly,water_jump,1,3,LSTM 16/48,9-12 observed months,12.0,451,6,0.6254681647940076
+point_anomaly,water_jump,1,3,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.6711610486891386
+point_anomaly,water_jump,1,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.5790262172284644
+point_anomaly,water_jump,1,4,LSTM 16/48,9-12 observed months,12.0,450,5,0.649438202247191
+point_anomaly,water_jump,1,4,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.7065168539325842
+point_anomaly,water_jump,1,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.7096629213483145
+point_anomaly,water_jump,1,5,LSTM 16/48,9-12 observed months,12.0,451,6,0.7007490636704119
+point_anomaly,water_jump,1,5,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.7037453183520599
+point_anomaly,water_jump,1,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.6659176029962547
+point_anomaly,water_jump,1,6,LSTM 16/48,9-12 observed months,12.0,451,6,0.7288389513108615
+point_anomaly,water_jump,1,6,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.7779026217228464
+point_anomaly,water_jump,1,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.5352059925093633
+point_anomaly,water_jump,1,7,LSTM 16/48,9-12 observed months,12.0,451,6,0.7876404494382022
+point_anomaly,water_jump,1,7,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.8280898876404494
+point_anomaly,water_jump,1,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.6955056179775281
+point_anomaly,water_jump,1,8,LSTM 16/48,9-12 observed months,12.0,451,6,0.5883895131086142
+point_anomaly,water_jump,1,8,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.6707865168539325
+point_anomaly,water_jump,1,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.802621722846442
+point_anomaly,water_jump,1,9,LSTM 16/48,9-12 observed months,12.0,450,5,0.7298876404494382
+point_anomaly,water_jump,1,9,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.7541573033707865
+point_anomaly,water_jump,1,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.5941573033707865
+point_anomaly,water_jump,1,10,LSTM 16/48,9-12 observed months,12.0,450,5,0.6206741573033708
+point_anomaly,water_jump,1,10,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.6786516853932584
+point_anomaly,water_jump,1,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.6615730337078652
+point_anomaly,water_jump,2,1,LSTM 16/48,9-12 observed months,12.0,450,5,0.8984269662921349
+point_anomaly,water_jump,2,1,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9375280898876405
+point_anomaly,water_jump,2,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.941123595505618
+point_anomaly,water_jump,2,2,LSTM 16/48,9-12 observed months,12.0,450,5,0.9631460674157303
+point_anomaly,water_jump,2,2,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9730337078651685
+point_anomaly,water_jump,2,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9667415730337079
+point_anomaly,water_jump,2,3,LSTM 16/48,9-12 observed months,12.0,450,5,0.9725842696629213
+point_anomaly,water_jump,2,3,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9869662921348314
+point_anomaly,water_jump,2,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9748314606741573
+point_anomaly,water_jump,2,4,LSTM 16/48,9-12 observed months,12.0,450,5,0.861123595505618
+point_anomaly,water_jump,2,4,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9065168539325843
+point_anomaly,water_jump,2,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9582022471910113
+point_anomaly,water_jump,2,5,LSTM 16/48,9-12 observed months,12.0,451,6,0.9344569288389514
+point_anomaly,water_jump,2,5,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9794007490636705
+point_anomaly,water_jump,2,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9123595505617977
+point_anomaly,water_jump,2,6,LSTM 16/48,9-12 observed months,12.0,450,5,0.9757303370786516
+point_anomaly,water_jump,2,6,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9865168539325843
+point_anomaly,water_jump,2,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.971685393258427
+point_anomaly,water_jump,2,7,LSTM 16/48,9-12 observed months,12.0,450,5,0.9208988764044943
+point_anomaly,water_jump,2,7,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9514606741573034
+point_anomaly,water_jump,2,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.8997752808988764
+point_anomaly,water_jump,2,8,LSTM 16/48,9-12 observed months,12.0,450,5,0.9164044943820224
+point_anomaly,water_jump,2,8,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9550561797752809
+point_anomaly,water_jump,2,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9226966292134832
+point_anomaly,water_jump,2,9,LSTM 16/48,9-12 observed months,12.0,450,5,0.9689887640449438
+point_anomaly,water_jump,2,9,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9820224719101123
+point_anomaly,water_jump,2,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.929438202247191
+point_anomaly,water_jump,2,10,LSTM 16/48,9-12 observed months,12.0,450,5,0.9761797752808989
+point_anomaly,water_jump,2,10,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9824719101123596
+point_anomaly,water_jump,2,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9334831460674158
+point_anomaly,water_jump,3,1,LSTM 16/48,9-12 observed months,12.0,450,5,0.9901123595505618
+point_anomaly,water_jump,3,1,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9946067415730337
+point_anomaly,water_jump,3,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9856179775280899
+point_anomaly,water_jump,3,2,LSTM 16/48,9-12 observed months,12.0,450,5,0.9914606741573033
+point_anomaly,water_jump,3,2,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9968539325842697
+point_anomaly,water_jump,3,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9743820224719101
+point_anomaly,water_jump,3,3,LSTM 16/48,9-12 observed months,12.0,451,6,0.9887640449438202
+point_anomaly,water_jump,3,3,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9940074906367041
+point_anomaly,water_jump,3,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9895131086142321
+point_anomaly,water_jump,3,4,LSTM 16/48,9-12 observed months,12.0,450,5,0.9991011235955056
+point_anomaly,water_jump,3,4,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9995505617977528
+point_anomaly,water_jump,3,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9932584269662921
+point_anomaly,water_jump,3,5,LSTM 16/48,9-12 observed months,12.0,450,5,0.9919101123595505
+point_anomaly,water_jump,3,5,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9950561797752808
+point_anomaly,water_jump,3,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9914606741573033
+point_anomaly,water_jump,3,6,LSTM 16/48,9-12 observed months,12.0,450,5,0.8853932584269663
+point_anomaly,water_jump,3,6,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9586516853932584
+point_anomaly,water_jump,3,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9649438202247191
+point_anomaly,water_jump,3,7,LSTM 16/48,9-12 observed months,12.0,451,6,0.9827715355805243
+point_anomaly,water_jump,3,7,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9902621722846442
+point_anomaly,water_jump,3,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9898876404494382
+point_anomaly,water_jump,3,8,LSTM 16/48,9-12 observed months,12.0,451,6,0.9835205992509364
+point_anomaly,water_jump,3,8,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9898876404494381
+point_anomaly,water_jump,3,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9838951310861423
+point_anomaly,water_jump,3,9,LSTM 16/48,9-12 observed months,12.0,450,5,0.9662921348314607
+point_anomaly,water_jump,3,9,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9869662921348314
+point_anomaly,water_jump,3,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9779775280898877
+point_anomaly,water_jump,3,10,LSTM 16/48,9-12 observed months,12.0,451,6,0.9895131086142321
+point_anomaly,water_jump,3,10,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.993632958801498
+point_anomaly,water_jump,3,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9883895131086142
+sudden_persistent_step,vv_vh_shift,1,1,LSTM 16/48,9-12 observed months,12.0,450,5,0.9132584269662921
+sudden_persistent_step,vv_vh_shift,1,1,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9235955056179775
+sudden_persistent_step,vv_vh_shift,1,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9146067415730337
+sudden_persistent_step,vv_vh_shift,1,2,LSTM 16/48,9-12 observed months,12.0,450,5,0.7559550561797753
+sudden_persistent_step,vv_vh_shift,1,2,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.8768539325842697
+sudden_persistent_step,vv_vh_shift,1,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.8624719101123596
+sudden_persistent_step,vv_vh_shift,1,3,LSTM 16/48,9-12 observed months,12.0,451,6,0.8531835205992508
+sudden_persistent_step,vv_vh_shift,1,3,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9153558052434457
+sudden_persistent_step,vv_vh_shift,1,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9314606741573034
+sudden_persistent_step,vv_vh_shift,1,4,LSTM 16/48,9-12 observed months,12.0,450,5,0.8400000000000001
+sudden_persistent_step,vv_vh_shift,1,4,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9217977528089887
+sudden_persistent_step,vv_vh_shift,1,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.8773033707865168
+sudden_persistent_step,vv_vh_shift,1,5,LSTM 16/48,9-12 observed months,12.0,451,6,0.8546816479400748
+sudden_persistent_step,vv_vh_shift,1,5,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9322097378277154
+sudden_persistent_step,vv_vh_shift,1,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9213483146067416
+sudden_persistent_step,vv_vh_shift,1,6,LSTM 16/48,9-12 observed months,12.0,451,6,0.8419475655430712
+sudden_persistent_step,vv_vh_shift,1,6,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9224719101123595
+sudden_persistent_step,vv_vh_shift,1,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.8539325842696629
+sudden_persistent_step,vv_vh_shift,1,7,LSTM 16/48,9-12 observed months,12.0,450,5,0.9056179775280899
+sudden_persistent_step,vv_vh_shift,1,7,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9114606741573034
+sudden_persistent_step,vv_vh_shift,1,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.903370786516854
+sudden_persistent_step,vv_vh_shift,1,8,LSTM 16/48,9-12 observed months,12.0,451,6,0.6767790262172285
+sudden_persistent_step,vv_vh_shift,1,8,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.8089887640449438
+sudden_persistent_step,vv_vh_shift,1,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.7561797752808989
+sudden_persistent_step,vv_vh_shift,1,9,LSTM 16/48,9-12 observed months,12.0,450,5,0.7689887640449438
+sudden_persistent_step,vv_vh_shift,1,9,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.8813483146067416
+sudden_persistent_step,vv_vh_shift,1,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.8584269662921349
+sudden_persistent_step,vv_vh_shift,1,10,LSTM 16/48,9-12 observed months,12.0,451,6,0.7554307116104869
+sudden_persistent_step,vv_vh_shift,1,10,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.8554307116104869
+sudden_persistent_step,vv_vh_shift,1,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.8363295880149813
+sudden_persistent_step,vv_vh_shift,2,1,LSTM 16/48,9-12 observed months,12.0,451,6,0.9475655430711611
+sudden_persistent_step,vv_vh_shift,2,1,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.993632958801498
+sudden_persistent_step,vv_vh_shift,2,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9764044943820225
+sudden_persistent_step,vv_vh_shift,2,2,LSTM 16/48,9-12 observed months,12.0,451,6,0.9644194756554307
+sudden_persistent_step,vv_vh_shift,2,2,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.995131086142322
+sudden_persistent_step,vv_vh_shift,2,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9913857677902622
+sudden_persistent_step,vv_vh_shift,2,3,LSTM 16/48,9-12 observed months,12.0,450,5,0.9883146067415731
+sudden_persistent_step,vv_vh_shift,2,3,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9977528089887641
+sudden_persistent_step,vv_vh_shift,2,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9986516853932584
+sudden_persistent_step,vv_vh_shift,2,4,LSTM 16/48,9-12 observed months,12.0,451,6,0.9801498127340824
+sudden_persistent_step,vv_vh_shift,2,4,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9951310861423222
+sudden_persistent_step,vv_vh_shift,2,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9970037453183521
+sudden_persistent_step,vv_vh_shift,2,5,LSTM 16/48,9-12 observed months,12.0,450,5,0.9842696629213483
+sudden_persistent_step,vv_vh_shift,2,5,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9973033707865169
+sudden_persistent_step,vv_vh_shift,2,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9914606741573033
+sudden_persistent_step,vv_vh_shift,2,6,LSTM 16/48,9-12 observed months,12.0,450,5,0.9784269662921348
+sudden_persistent_step,vv_vh_shift,2,6,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9946067415730336
+sudden_persistent_step,vv_vh_shift,2,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9914606741573033
+sudden_persistent_step,vv_vh_shift,2,7,LSTM 16/48,9-12 observed months,12.0,450,5,0.9734831460674157
+sudden_persistent_step,vv_vh_shift,2,7,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.992808988764045
+sudden_persistent_step,vv_vh_shift,2,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9937078651685394
+sudden_persistent_step,vv_vh_shift,2,8,LSTM 16/48,9-12 observed months,12.0,450,5,0.9811235955056179
+sudden_persistent_step,vv_vh_shift,2,8,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9964044943820224
+sudden_persistent_step,vv_vh_shift,2,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9932584269662921
+sudden_persistent_step,vv_vh_shift,2,9,LSTM 16/48,9-12 observed months,12.0,451,6,0.9670411985018726
+sudden_persistent_step,vv_vh_shift,2,9,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9925093632958801
+sudden_persistent_step,vv_vh_shift,2,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9831460674157303
+sudden_persistent_step,vv_vh_shift,2,10,LSTM 16/48,9-12 observed months,12.0,451,6,0.9779026217228464
+sudden_persistent_step,vv_vh_shift,2,10,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.995131086142322
+sudden_persistent_step,vv_vh_shift,2,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9913857677902622
+sudden_persistent_step,vv_vh_shift,3,1,LSTM 16/48,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,vv_vh_shift,3,1,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,vv_vh_shift,3,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,vv_vh_shift,3,2,LSTM 16/48,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,vv_vh_shift,3,2,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,vv_vh_shift,3,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,vv_vh_shift,3,3,LSTM 16/48,9-12 observed months,12.0,450,5,0.9991011235955056
+sudden_persistent_step,vv_vh_shift,3,3,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,vv_vh_shift,3,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,vv_vh_shift,3,4,LSTM 16/48,9-12 observed months,12.0,451,6,0.9985018726591761
+sudden_persistent_step,vv_vh_shift,3,4,LSTM oracle clean-input,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,vv_vh_shift,3,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,vv_vh_shift,3,5,LSTM 16/48,9-12 observed months,12.0,450,5,0.9986516853932584
+sudden_persistent_step,vv_vh_shift,3,5,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,vv_vh_shift,3,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,vv_vh_shift,3,6,LSTM 16/48,9-12 observed months,12.0,450,5,0.9995505617977528
+sudden_persistent_step,vv_vh_shift,3,6,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,vv_vh_shift,3,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,vv_vh_shift,3,7,LSTM 16/48,9-12 observed months,12.0,450,5,0.9995505617977528
+sudden_persistent_step,vv_vh_shift,3,7,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,vv_vh_shift,3,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,vv_vh_shift,3,8,LSTM 16/48,9-12 observed months,12.0,450,5,0.9986516853932584
+sudden_persistent_step,vv_vh_shift,3,8,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,vv_vh_shift,3,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,vv_vh_shift,3,9,LSTM 16/48,9-12 observed months,12.0,451,6,0.997003745318352
+sudden_persistent_step,vv_vh_shift,3,9,LSTM oracle clean-input,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,vv_vh_shift,3,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,vv_vh_shift,3,10,LSTM 16/48,9-12 observed months,12.0,451,6,0.996629213483146
+sudden_persistent_step,vv_vh_shift,3,10,LSTM oracle clean-input,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,vv_vh_shift,3,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_drop,1,1,LSTM 16/48,9-12 observed months,12.0,451,6,0.80187265917603
+sudden_persistent_step,water_drop,1,1,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.900749063670412
+sudden_persistent_step,water_drop,1,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.8872659176029963
+sudden_persistent_step,water_drop,1,2,LSTM 16/48,9-12 observed months,12.0,451,6,0.8674157303370786
+sudden_persistent_step,water_drop,1,2,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.8906367041198502
+sudden_persistent_step,water_drop,1,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.8801498127340824
+sudden_persistent_step,water_drop,1,3,LSTM 16/48,9-12 observed months,12.0,450,5,0.8215730337078652
+sudden_persistent_step,water_drop,1,3,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9056179775280899
+sudden_persistent_step,water_drop,1,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.891685393258427
+sudden_persistent_step,water_drop,1,4,LSTM 16/48,9-12 observed months,12.0,450,5,0.8435955056179775
+sudden_persistent_step,water_drop,1,4,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.910561797752809
+sudden_persistent_step,water_drop,1,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9042696629213484
+sudden_persistent_step,water_drop,1,5,LSTM 16/48,9-12 observed months,12.0,451,6,0.8164794007490637
+sudden_persistent_step,water_drop,1,5,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9086142322097378
+sudden_persistent_step,water_drop,1,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.898876404494382
+sudden_persistent_step,water_drop,1,6,LSTM 16/48,9-12 observed months,12.0,450,5,0.8247191011235955
+sudden_persistent_step,water_drop,1,6,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9110112359550562
+sudden_persistent_step,water_drop,1,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.8925842696629214
+sudden_persistent_step,water_drop,1,7,LSTM 16/48,9-12 observed months,12.0,451,6,0.7913857677902622
+sudden_persistent_step,water_drop,1,7,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.8752808988764045
+sudden_persistent_step,water_drop,1,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.8921348314606742
+sudden_persistent_step,water_drop,1,8,LSTM 16/48,9-12 observed months,12.0,450,5,0.7357303370786517
+sudden_persistent_step,water_drop,1,8,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.8323595505617977
+sudden_persistent_step,water_drop,1,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.8853932584269663
+sudden_persistent_step,water_drop,1,9,LSTM 16/48,9-12 observed months,12.0,450,5,0.8323595505617977
+sudden_persistent_step,water_drop,1,9,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9173033707865168
+sudden_persistent_step,water_drop,1,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9029213483146068
+sudden_persistent_step,water_drop,1,10,LSTM 16/48,9-12 observed months,12.0,450,5,0.7770786516853933
+sudden_persistent_step,water_drop,1,10,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.8629213483146068
+sudden_persistent_step,water_drop,1,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.8782022471910113
+sudden_persistent_step,water_drop,2,1,LSTM 16/48,9-12 observed months,12.0,450,5,0.9878651685393259
+sudden_persistent_step,water_drop,2,1,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9986516853932584
+sudden_persistent_step,water_drop,2,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_drop,2,2,LSTM 16/48,9-12 observed months,12.0,451,6,0.9767790262172285
+sudden_persistent_step,water_drop,2,2,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9943820224719101
+sudden_persistent_step,water_drop,2,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9906367041198503
+sudden_persistent_step,water_drop,2,3,LSTM 16/48,9-12 observed months,12.0,451,6,0.9842696629213483
+sudden_persistent_step,water_drop,2,3,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9936329588014982
+sudden_persistent_step,water_drop,2,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9913857677902621
+sudden_persistent_step,water_drop,2,4,LSTM 16/48,9-12 observed months,12.0,451,6,0.9625468164794008
+sudden_persistent_step,water_drop,2,4,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9906367041198502
+sudden_persistent_step,water_drop,2,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9928838951310862
+sudden_persistent_step,water_drop,2,5,LSTM 16/48,9-12 observed months,12.0,450,5,0.9820224719101124
+sudden_persistent_step,water_drop,2,5,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9955056179775281
+sudden_persistent_step,water_drop,2,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9955056179775281
+sudden_persistent_step,water_drop,2,6,LSTM 16/48,9-12 observed months,12.0,451,6,0.9730337078651685
+sudden_persistent_step,water_drop,2,6,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9925093632958801
+sudden_persistent_step,water_drop,2,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9902621722846442
+sudden_persistent_step,water_drop,2,7,LSTM 16/48,9-12 observed months,12.0,450,5,0.9784269662921349
+sudden_persistent_step,water_drop,2,7,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9946067415730337
+sudden_persistent_step,water_drop,2,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9955056179775281
+sudden_persistent_step,water_drop,2,8,LSTM 16/48,9-12 observed months,12.0,450,5,0.9793258426966291
+sudden_persistent_step,water_drop,2,8,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9950561797752808
+sudden_persistent_step,water_drop,2,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9919101123595506
+sudden_persistent_step,water_drop,2,9,LSTM 16/48,9-12 observed months,12.0,451,6,0.9730337078651685
+sudden_persistent_step,water_drop,2,9,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9936329588014982
+sudden_persistent_step,water_drop,2,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9928838951310861
+sudden_persistent_step,water_drop,2,10,LSTM 16/48,9-12 observed months,12.0,450,5,0.9703370786516854
+sudden_persistent_step,water_drop,2,10,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9923595505617977
+sudden_persistent_step,water_drop,2,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9950561797752809
+sudden_persistent_step,water_drop,3,1,LSTM 16/48,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_drop,3,1,LSTM oracle clean-input,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_drop,3,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_drop,3,2,LSTM 16/48,9-12 observed months,12.0,450,5,0.9986516853932584
+sudden_persistent_step,water_drop,3,2,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_drop,3,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_drop,3,3,LSTM 16/48,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_drop,3,3,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_drop,3,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_drop,3,4,LSTM 16/48,9-12 observed months,12.0,451,6,0.999625468164794
+sudden_persistent_step,water_drop,3,4,LSTM oracle clean-input,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_drop,3,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_drop,3,5,LSTM 16/48,9-12 observed months,12.0,450,5,0.9991011235955056
+sudden_persistent_step,water_drop,3,5,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_drop,3,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_drop,3,6,LSTM 16/48,9-12 observed months,12.0,451,6,0.999625468164794
+sudden_persistent_step,water_drop,3,6,LSTM oracle clean-input,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_drop,3,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_drop,3,7,LSTM 16/48,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_drop,3,7,LSTM oracle clean-input,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_drop,3,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_drop,3,8,LSTM 16/48,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_drop,3,8,LSTM oracle clean-input,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_drop,3,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_drop,3,9,LSTM 16/48,9-12 observed months,12.0,451,6,0.99812734082397
+sudden_persistent_step,water_drop,3,9,LSTM oracle clean-input,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_drop,3,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_drop,3,10,LSTM 16/48,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_drop,3,10,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_drop,3,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_jump,1,1,LSTM 16/48,9-12 observed months,12.0,451,6,0.899625468164794
+sudden_persistent_step,water_jump,1,1,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9397003745318352
+sudden_persistent_step,water_jump,1,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.852434456928839
+sudden_persistent_step,water_jump,1,2,LSTM 16/48,9-12 observed months,12.0,451,6,0.7812734082397004
+sudden_persistent_step,water_jump,1,2,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9044943820224719
+sudden_persistent_step,water_jump,1,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.8749063670411985
+sudden_persistent_step,water_jump,1,3,LSTM 16/48,9-12 observed months,12.0,451,6,0.7337078651685394
+sudden_persistent_step,water_jump,1,3,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.8700374531835207
+sudden_persistent_step,water_jump,1,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.7820224719101123
+sudden_persistent_step,water_jump,1,4,LSTM 16/48,9-12 observed months,12.0,450,5,0.7537078651685393
+sudden_persistent_step,water_jump,1,4,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9051685393258427
+sudden_persistent_step,water_jump,1,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.7694382022471911
+sudden_persistent_step,water_jump,1,5,LSTM 16/48,9-12 observed months,12.0,451,6,0.7614232209737827
+sudden_persistent_step,water_jump,1,5,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.850187265917603
+sudden_persistent_step,water_jump,1,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.7846441947565543
+sudden_persistent_step,water_jump,1,6,LSTM 16/48,9-12 observed months,12.0,451,6,0.851685393258427
+sudden_persistent_step,water_jump,1,6,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9340823970037453
+sudden_persistent_step,water_jump,1,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.8445692883895131
+sudden_persistent_step,water_jump,1,7,LSTM 16/48,9-12 observed months,12.0,451,6,0.8670411985018727
+sudden_persistent_step,water_jump,1,7,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9138576779026217
+sudden_persistent_step,water_jump,1,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.8307116104868913
+sudden_persistent_step,water_jump,1,8,LSTM 16/48,9-12 observed months,12.0,451,6,0.7820224719101123
+sudden_persistent_step,water_jump,1,8,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.8898876404494382
+sudden_persistent_step,water_jump,1,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.8198501872659176
+sudden_persistent_step,water_jump,1,9,LSTM 16/48,9-12 observed months,12.0,450,5,0.8112359550561798
+sudden_persistent_step,water_jump,1,9,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.8755056179775281
+sudden_persistent_step,water_jump,1,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.8391011235955056
+sudden_persistent_step,water_jump,1,10,LSTM 16/48,9-12 observed months,12.0,450,5,0.7492134831460675
+sudden_persistent_step,water_jump,1,10,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.8957303370786517
+sudden_persistent_step,water_jump,1,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.7640449438202247
+sudden_persistent_step,water_jump,2,1,LSTM 16/48,9-12 observed months,12.0,450,5,0.978876404494382
+sudden_persistent_step,water_jump,2,1,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.997752808988764
+sudden_persistent_step,water_jump,2,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9842696629213482
+sudden_persistent_step,water_jump,2,2,LSTM 16/48,9-12 observed months,12.0,450,5,0.969438202247191
+sudden_persistent_step,water_jump,2,2,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9919101123595505
+sudden_persistent_step,water_jump,2,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.981123595505618
+sudden_persistent_step,water_jump,2,3,LSTM 16/48,9-12 observed months,12.0,450,5,0.978876404494382
+sudden_persistent_step,water_jump,2,3,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9973033707865169
+sudden_persistent_step,water_jump,2,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9950561797752809
+sudden_persistent_step,water_jump,2,4,LSTM 16/48,9-12 observed months,12.0,450,5,0.9640449438202248
+sudden_persistent_step,water_jump,2,4,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9901123595505618
+sudden_persistent_step,water_jump,2,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9685393258426966
+sudden_persistent_step,water_jump,2,5,LSTM 16/48,9-12 observed months,12.0,451,6,0.9749063670411985
+sudden_persistent_step,water_jump,2,5,LSTM oracle clean-input,9-12 observed months,12.0,451,6,0.9943820224719101
+sudden_persistent_step,water_jump,2,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,0.9734082397003745
+sudden_persistent_step,water_jump,2,6,LSTM 16/48,9-12 observed months,12.0,450,5,0.9582022471910112
+sudden_persistent_step,water_jump,2,6,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9910112359550561
+sudden_persistent_step,water_jump,2,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9761797752808989
+sudden_persistent_step,water_jump,2,7,LSTM 16/48,9-12 observed months,12.0,450,5,0.9743820224719102
+sudden_persistent_step,water_jump,2,7,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9955056179775281
+sudden_persistent_step,water_jump,2,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9833707865168538
+sudden_persistent_step,water_jump,2,8,LSTM 16/48,9-12 observed months,12.0,450,5,0.9680898876404495
+sudden_persistent_step,water_jump,2,8,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.995505617977528
+sudden_persistent_step,water_jump,2,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9806741573033707
+sudden_persistent_step,water_jump,2,9,LSTM 16/48,9-12 observed months,12.0,450,5,0.9667415730337079
+sudden_persistent_step,water_jump,2,9,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.992808988764045
+sudden_persistent_step,water_jump,2,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.9838202247191011
+sudden_persistent_step,water_jump,2,10,LSTM 16/48,9-12 observed months,12.0,450,5,0.9878651685393258
+sudden_persistent_step,water_jump,2,10,LSTM oracle clean-input,9-12 observed months,12.0,450,5,0.9991011235955056
+sudden_persistent_step,water_jump,2,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,0.997752808988764
+sudden_persistent_step,water_jump,3,1,LSTM 16/48,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_jump,3,1,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_jump,3,1,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_jump,3,2,LSTM 16/48,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_jump,3,2,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_jump,3,2,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_jump,3,3,LSTM 16/48,9-12 observed months,12.0,451,6,0.9988764044943821
+sudden_persistent_step,water_jump,3,3,LSTM oracle clean-input,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_jump,3,3,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_jump,3,4,LSTM 16/48,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_jump,3,4,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_jump,3,4,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_jump,3,5,LSTM 16/48,9-12 observed months,12.0,450,5,0.9986516853932584
+sudden_persistent_step,water_jump,3,5,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_jump,3,5,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_jump,3,6,LSTM 16/48,9-12 observed months,12.0,450,5,0.9991011235955056
+sudden_persistent_step,water_jump,3,6,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_jump,3,6,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_jump,3,7,LSTM 16/48,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_jump,3,7,LSTM oracle clean-input,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_jump,3,7,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_jump,3,8,LSTM 16/48,9-12 observed months,12.0,451,6,0.99812734082397
+sudden_persistent_step,water_jump,3,8,LSTM oracle clean-input,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_jump,3,8,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_jump,3,9,LSTM 16/48,9-12 observed months,12.0,450,5,0.9995505617977528
+sudden_persistent_step,water_jump,3,9,LSTM oracle clean-input,9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_jump,3,9,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,450,5,1.0
+sudden_persistent_step,water_jump,3,10,LSTM 16/48,9-12 observed months,12.0,451,6,0.999625468164794
+sudden_persistent_step,water_jump,3,10,LSTM oracle clean-input,9-12 observed months,12.0,451,6,1.0
+sudden_persistent_step,water_jump,3,10,Seasonal baseline (2019-2022 ref),9-12 observed months,12.0,451,6,1.0

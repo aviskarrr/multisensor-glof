@@ -1,0 +1,72 @@
+{
+  "selected_candidate": "lr0p001_drop0p2_latent16_mse",
+  "selected_configuration": {
+    "config_id": "lr0p001_drop0p2_latent16_mse",
+    "learning_rate": 0.001,
+    "dropout": 0.2,
+    "latent_size": 16,
+    "hidden_size": 48,
+    "loss_name": "mse",
+    "huber_delta": null,
+    "satellite_weight_ratio": null,
+    "sequence_length": 12,
+    "input_features": 9,
+    "output_features": 7,
+    "lstm_layers": 1,
+    "dropout_location": "latent representation before decoder",
+    "optimizer": "Adam",
+    "batch_size": 256,
+    "max_epochs": 100,
+    "early_stopping_patience": 10,
+    "gradient_clip_norm": 1.0
+  },
+  "selected_seed42_checkpoint": "best_finetuned_checkpoint.pt",
+  "selection_rule": "0.25*point + 0.25*persistent-step + 0.50*gradual mean ROC-AUC; must satisfy approved family/severity non-inferiority guardrails",
+  "selection_scores": {
+    "point": 0.8855819114995145,
+    "persistent_step": 0.9284832847829101,
+    "gradual": 0.7779403808964285,
+    "composite": 0.8424864895188204
+  },
+  "exploratory_2023": true,
+  "heldout_2024_2025_used_for_selection": false,
+  "seed42_baseline_reused": true,
+  "training_seeds_finalists": [
+    42,
+    43,
+    44
+  ],
+  "scenario_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "sanitization": {
+    "train_s1_missing_months": 0,
+    "train_s2_missing_months": 16641,
+    "train_vv_values_replaced": 0,
+    "train_vh_values_replaced": 0,
+    "train_ndwi_values_replaced": 16641,
+    "train_water_area_values_replaced": 16641,
+    "val_s1_missing_months": 4,
+    "val_s2_missing_months": 180,
+    "val_vv_values_replaced": 4,
+    "val_vh_values_replaced": 4,
+    "val_ndwi_values_replaced": 180,
+    "val_water_area_values_replaced": 180
+  },
+  "seasonal_reference_fallbacks": {
+    "S2_NDWI_mean": 3,
+    "S2_water_area_km2": 3,
+    "VV_mean": 0,
+    "VH_mean": 0
+  },
+  "loss_checks_passed": true
+}

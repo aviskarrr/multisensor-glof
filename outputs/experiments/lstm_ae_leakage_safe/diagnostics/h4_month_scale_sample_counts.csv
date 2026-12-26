@@ -1,0 +1,5 @@
+feature,median_monthly_sample_count,min_monthly_sample_count,fraction_calendar_month_cells_fallback_to_all_months
+S2_NDWI_mean,4,0,0.008771929824561403
+S2_water_area_km2,4,0,0.008771929824561403
+VV_mean,4,4,0.0
+VH_mean,4,4,0.0

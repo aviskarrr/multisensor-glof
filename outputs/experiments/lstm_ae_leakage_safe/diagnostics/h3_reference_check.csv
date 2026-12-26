@@ -1,0 +1,5 @@
+feature,max_abs_difference_from_training_only_2023_reference,fallback_count,reference_years,2024_2025_used
+S2_NDWI_mean,0.0,3,2019-2022,False
+S2_water_area_km2,0.0,3,2019-2022,False
+VV_mean,0.0,0,2019-2022,False
+VH_mean,0.0,0,2019-2022,False

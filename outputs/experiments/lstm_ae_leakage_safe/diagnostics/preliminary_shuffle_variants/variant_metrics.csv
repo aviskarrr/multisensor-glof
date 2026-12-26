@@ -1,0 +1,13 @@
+hypothesis,name,input_mode,output_size,latent,hidden,seed,random_mask,filtered,sequence_length,dropout,learning_rate,batch_size,max_epochs,early_stopping_patience,gradient_clip_norm,best_epoch,best_train_loss,best_validation_loss,used_2024_2025,checkpoint,satellite_validation_mse,satellite_valid_targets,train_window_count,removed_train_windows_for_H9
+H6,satellite_only,satellite_only,4,16,48,42,False,False,12,0.2,0.001,256,100,10,1.0,69,0.3769799473515709,0.3339067464764597,False,H6_satellite_only_seed42.pt,0.33390677375610434,23344,18278,0
+H6,satellite_only,satellite_only,4,16,48,43,False,False,12,0.2,0.001,256,100,10,1.0,71,0.3817940218871021,0.33616429456778385,False,H6_satellite_only_seed43.pt,0.33616427969981577,23344,18278,0
+H6,satellite_only,satellite_only,4,16,48,44,False,False,12,0.2,0.001,256,100,10,1.0,91,0.36172401229769024,0.319024149254424,False,H6_satellite_only_seed44.pt,0.3190241311003363,23344,18278,0
+H6,climate_input_satellite_targets,all,4,16,48,42,False,False,12,0.2,0.001,256,100,10,1.0,61,0.37382074546924804,0.33510024079604867,False,H6_climate_input_satellite_targets_seed42.pt,0.3351002432370202,23344,18278,0
+H6,climate_input_satellite_targets,all,4,16,48,43,False,False,12,0.2,0.001,256,100,10,1.0,59,0.3787332189938801,0.3341736979552783,False,H6_climate_input_satellite_targets_seed43.pt,0.3341736718348398,23344,18278,0
+H6,climate_input_satellite_targets,all,4,16,48,44,False,False,12,0.2,0.001,256,100,10,1.0,86,0.3619871797190593,0.31699584851921053,False,H6_climate_input_satellite_targets_seed44.pt,0.3169958521193883,23344,18278,0
+H7,latent4,all,7,4,48,42,False,False,12,0.2,0.001,256,100,10,1.0,11,0.5068371940787824,0.4329215209236221,False,H7_latent4_seed42.pt,0.6032111603891792,23344,18278,0
+H7,latent8,all,7,8,48,42,False,False,12,0.2,0.001,256,100,10,1.0,19,0.39892850272609,0.39594106760801356,False,H7_latent8_seed42.pt,0.5454188576293695,23344,18278,0
+H7,latent16,all,7,16,48,42,False,False,12,0.2,0.001,256,100,10,1.0,30,0.3025754744209976,0.29721233172914996,False,H7_latent16_seed42.pt,0.42808326684587045,23344,18278,0
+H7,latent24,all,7,24,48,42,False,False,12,0.2,0.001,256,100,10,1.0,36,0.26519115964460527,0.28350173121405536,False,H7_latent24_seed42.pt,0.4093414160223184,23344,18278,0
+H9,seasonal_top5pct_removed,all,7,16,48,42,False,True,12,0.2,0.001,256,100,10,1.0,25,0.3008058409510669,0.30390754269037096,False,H9_seasonal_top5pct_removed_seed42.pt,0.43759847618767134,23344,17364,914
+H10,random_month_masked_training,all,7,16,48,42,True,False,12,0.2,0.001,256,100,10,1.0,30,0.3081256227171881,0.3011212457906896,False,H10_random_month_masked_training_seed42.pt,0.434689914632775,23344,18278,0

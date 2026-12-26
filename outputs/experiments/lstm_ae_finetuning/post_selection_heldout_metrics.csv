@@ -1,0 +1,47 @@
+model,year,feature,mse,valid_target_elements,scope,used_for_model_selection
+"Seasonal naive (satellite, 4 features)",2024,S2_NDWI_mean,0.8293888444402611,5478,feature,False
+"Seasonal naive (satellite, 4 features)",2024,S2_water_area_km2,0.8659303406809055,5478,feature,False
+"Seasonal naive (satellite, 4 features)",2024,VV_mean,0.6259892060849992,5928,feature,False
+"Seasonal naive (satellite, 4 features)",2024,VH_mean,0.3218593005387567,5928,feature,False
+"Seasonal naive (satellite, 4 features)",2024,ALL_4_SATELLITE_FEATURES,0.6534194350242615,22812,four-feature aggregate,False
+Selected fine-tuned candidate,2024,ALL_7_FEATURES,0.3205243098534954,40596,seven-feature aggregate,False
+Selected fine-tuned candidate,2024,ALL_4_SATELLITE_FEATURES,0.4762617349624634,22812,four-feature aggregate,False
+Selected fine-tuned candidate,2024,S2_NDWI_mean,0.5058341052419907,5478,feature,False
+Selected fine-tuned candidate,2024,S2_water_area_km2,0.6716443633197563,5478,feature,False
+Selected fine-tuned candidate,2024,VV_mean,0.45096521210252194,5928,feature,False
+Selected fine-tuned candidate,2024,VH_mean,0.29367808806590545,5928,feature,False
+Selected fine-tuned candidate,2024,GPM_Precipitation_mm,0.17145143990252826,5928,feature,False
+Selected fine-tuned candidate,2024,ERA5_temp_C,0.06149698687307587,5928,feature,False
+Selected fine-tuned candidate,2024,LST_mean_C,0.1293182476007665,5928,feature,False
+Saved 16/48 baseline,2024,ALL_7_FEATURES,0.3205243098534954,40596,seven-feature aggregate,False
+Saved 16/48 baseline,2024,ALL_4_SATELLITE_FEATURES,0.4762617349624634,22812,four-feature aggregate,False
+Saved 16/48 baseline,2024,S2_NDWI_mean,0.5058341052419907,5478,feature,False
+Saved 16/48 baseline,2024,S2_water_area_km2,0.6716443633197563,5478,feature,False
+Saved 16/48 baseline,2024,VV_mean,0.45096521210252194,5928,feature,False
+Saved 16/48 baseline,2024,VH_mean,0.29367808806590545,5928,feature,False
+Saved 16/48 baseline,2024,GPM_Precipitation_mm,0.17145143990252826,5928,feature,False
+Saved 16/48 baseline,2024,ERA5_temp_C,0.06149698687307587,5928,feature,False
+Saved 16/48 baseline,2024,LST_mean_C,0.1293182476007665,5928,feature,False
+"Seasonal naive (satellite, 4 features)",2025,S2_NDWI_mean,1.6013519878059919,5474,feature,False
+"Seasonal naive (satellite, 4 features)",2025,S2_water_area_km2,1.1869237674689441,5474,feature,False
+"Seasonal naive (satellite, 4 features)",2025,VV_mean,0.8545096496499662,5928,feature,False
+"Seasonal naive (satellite, 4 features)",2025,VH_mean,0.43722847180488783,5928,feature,False
+"Seasonal naive (satellite, 4 features)",2025,ALL_4_SATELLITE_FEATURES,1.0051077604293823,22804,four-feature aggregate,False
+Selected fine-tuned candidate,2025,ALL_7_FEATURES,0.48619184703606977,40588,seven-feature aggregate,False
+Selected fine-tuned candidate,2025,ALL_4_SATELLITE_FEATURES,0.7323644161224365,22804,four-feature aggregate,False
+Selected fine-tuned candidate,2025,S2_NDWI_mean,1.103539352221867,5474,feature,False
+Selected fine-tuned candidate,2025,S2_water_area_km2,0.87126108935422,5474,feature,False
+Selected fine-tuned candidate,2025,VV_mean,0.6374657511228492,5928,feature,False
+Selected fine-tuned candidate,2025,VH_mean,0.35625199332089236,5928,feature,False
+Selected fine-tuned candidate,2025,GPM_Precipitation_mm,0.21473582650003162,5928,feature,False
+Selected fine-tuned candidate,2025,ERA5_temp_C,0.08755213110713984,5928,feature,False
+Selected fine-tuned candidate,2025,LST_mean_C,0.20930390351536143,5928,feature,False
+Saved 16/48 baseline,2025,ALL_7_FEATURES,0.48619184703606977,40588,seven-feature aggregate,False
+Saved 16/48 baseline,2025,ALL_4_SATELLITE_FEATURES,0.7323644161224365,22804,four-feature aggregate,False
+Saved 16/48 baseline,2025,S2_NDWI_mean,1.103539352221867,5474,feature,False
+Saved 16/48 baseline,2025,S2_water_area_km2,0.87126108935422,5474,feature,False
+Saved 16/48 baseline,2025,VV_mean,0.6374657511228492,5928,feature,False
+Saved 16/48 baseline,2025,VH_mean,0.35625199332089236,5928,feature,False
+Saved 16/48 baseline,2025,GPM_Precipitation_mm,0.21473582650003162,5928,feature,False
+Saved 16/48 baseline,2025,ERA5_temp_C,0.08755213110713984,5928,feature,False
+Saved 16/48 baseline,2025,LST_mean_C,0.20930390351536143,5928,feature,False
